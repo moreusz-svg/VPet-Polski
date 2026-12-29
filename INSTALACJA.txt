@@ -1,12 +1,39 @@
 VPet po polsku • 1.0.0
 Windows / Steam • sprawdzono z kompilacją 27659208
 
-INSTALACJA
+Wybierz jedną metodę. Przy subskrypcji z Warsztatu Steam nie musisz
+pobierać ZIP-a ani kopiować plików do katalogu gry.
+
+INSTALACJA PRZEZ WARSZTAT STEAM
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3865669235
+
+1. Zamknij VPet, także w zasobniku systemowym obok zegara.
+2. Otwórz powyższy link, kliknij „Zasubskrybuj” i poczekaj, aż Steam
+   pobierze spolszczenie.
+3. Uruchom VPet przez Steam. Kliknij zwierzaka prawym przyciskiem myszy
+   i wybierz System → Settings → MOD Management.
+4. Zaznacz „VPet po polsku”. Jeśli mod jest wyłączony, kliknij Enable
+   i uruchom VPet ponownie.
+5. Otwórz System → Settings → Graphics. Na liście Language wybierz
+   pl-PL i uruchom VPet ponownie.
+
+Jeśli masz inne menu, użyj odpowiednich nazw opcji.
+
+   Chiński uproszczony       系统 → 设置面板 → MOD管理 → 启用该模组
+   Chiński tradycyjny        系統 → 設定選單 → 模組管理 → 啟用本模組
+   Polski                    System → Ustawienia → Mody → Włącz
+
+Nazwy zakładki grafiki dla każdego języka znajdziesz w kroku 6 poniżej.
+
+INSTALACJA Z PLIKU ZIP
+
+https://github.com/moreusz-svg/VPet-Polski/releases/latest/download/VPet-Polski.zip
 
 1. Zamknij VPet. Jeśli działa w zasobniku systemowym obok zegara, zamknij
    go również tam.
 2. Rozpakuj VPet-Polski.zip. Potrzebujesz folderu pl-PL z 39 plikami .lps.
-3. W bibliotece Steam kliknij prawym przyciskiem VPet-Simulator i wybierz
+3. W bibliotece Steam kliknij prawym przyciskiem VPet i wybierz
    Zarządzaj → Przeglądaj pliki lokalne.
 4. W katalogu gry otwórz mod\0000_core\lang i skopiuj do niego cały folder
    pl-PL. Jeśli masz już taki folder, najpierw przenieś go poza katalog gry.
@@ -26,18 +53,24 @@ INSTALACJA
 
 JEŚLI JĘZYKA NIE MA NA LIŚCIE
 
+Warsztat Steam
+Sprawdź, czy Steam pobrał mod i czy jest on włączony w MOD Management.
+Zamknij VPet całkowicie i uruchom go przez Steam.
+
+Plik ZIP
 Sprawdź, czy pliki .lps leżą bezpośrednio w pl-PL. Częstym powodem
-problemu jest podwójny folder pl-PL\pl-PL. Zamknij VPet całkowicie
-i uruchom ponownie. Opcja Language zachowuje angielską nazwę.
+problemu jest podwójny folder pl-PL\pl-PL. Po poprawieniu ścieżki
+uruchom VPet ponownie.
 
-USUWANIE I AKTUALIZACJA
+USUWANIE I ZMIANA METODY INSTALACJI
 
-Aby usunąć paczkę, wybierz inny język w VPet, zamknij grę i przenieś
-folder mod\0000_core\lang\pl-PL poza folder gry. Jeśli masz kopię
-wcześniejszego polskiego tłumaczenia, możesz przywrócić ją na miejsce.
+Wybierz inny język, np. en, i zamknij VPet.
+• Warsztat Steam — anuluj subskrypcję na stronie moda.
+• Plik ZIP — przenieś folder mod\0000_core\lang\pl-PL poza folder gry.
+  Zachowaj go jako kopię zapasową.
 
-Po aktualizacji gry może być konieczne ponowne skopiowanie folderu pl-PL.
-Nowe teksty gry mogą jeszcze nie mieć tłumaczenia.
+Jeśli przechodzisz z pliku ZIP na Warsztat, po przeniesieniu folderu
+wykonaj kroki instalacji przez Steam.
 
 Najnowsze wydanie
 https://github.com/moreusz-svg/VPet-Polski/releases/latest

@@ -1,8 +1,43 @@
 # VPet po polsku
 
-**[Pobierz spolszczenie ZIP](https://github.com/moreusz-svg/VPet-Polski/releases/latest/download/VPet-Polski.zip)** · [Wszystkie wydania](https://github.com/moreusz-svg/VPet-Polski/releases) · [Zgłoś błąd](https://github.com/moreusz-svg/VPet-Polski/issues)
+**[Otwórz w Warsztacie Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865669235)** · [Pobierz ZIP](https://github.com/moreusz-svg/VPet-Polski/releases/latest/download/VPet-Polski.zip) · [Wszystkie wydania](https://github.com/moreusz-svg/VPet-Polski/releases) · [Zgłoś błąd](https://github.com/moreusz-svg/VPet-Polski/issues)
 
-Nieoficjalne polskie tłumaczenie [VPet-Simulator na Steam](https://store.steampowered.com/app/1920960/VPet/) dla Windows. Paczka dodaje język **polski (`pl-PL`)** do ustawień gry. Wystarczy skopiować jeden folder. Nie potrzeba instalatora, dodatkowej wtyczki ani zmian w zapisach gry.
+Nieoficjalne spolszczenie [VPet-Simulator na Steam](https://store.steampowered.com/app/1920960/VPet/) dla Windows. Dodaje język **polski (`pl-PL`)** do menu, dialogów i opisów przedmiotów.
+
+## Instalacja w Windows
+
+**Wybierz jedną metodę.** Jeśli korzystasz z [Warsztatu Steam](#warsztat-steam), Steam pobierze pliki za Ciebie. [Instalacja z pliku ZIP](#instalacja-z-pliku-zip) wymaga ręcznego skopiowania jednego folderu.
+
+### Warsztat Steam
+
+1. Zamknij VPet, także w zasobniku systemowym obok zegara.
+2. Otwórz [VPet po polsku w Warsztacie Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865669235), kliknij **Zasubskrybuj** i poczekaj, aż Steam pobierze mod.
+3. Uruchom VPet przez Steam. Kliknij zwierzaka prawym przyciskiem myszy i wybierz **System → Settings → MOD Management**.
+4. Zaznacz **VPet po polsku**. Jeśli mod jest wyłączony, kliknij **Enable** i uruchom VPet ponownie.
+5. Kliknij zwierzaka prawym przyciskiem myszy i wybierz **System → Settings → Graphics**. Na liście **Language** wybierz **`pl-PL`** i jeszcze raz uruchom VPet.
+
+Jeśli masz chińskie menu, skorzystaj z [tabeli nazw opcji](#nazwy-opcji-w-grze). Po zmianie języka w menu zwierzaka zobaczysz **System → Ustawienia**.
+
+### Instalacja z pliku ZIP
+
+1. Zamknij VPet, także w zasobniku systemowym obok zegara.
+2. [Pobierz plik `VPet-Polski.zip`](https://github.com/moreusz-svg/VPet-Polski/releases/latest/download/VPet-Polski.zip) i wybierz **Wyodrębnij wszystkie**.
+3. W bibliotece Steam kliknij prawym przyciskiem myszy **VPet** i wybierz **Zarządzaj → Przeglądaj pliki lokalne**.
+4. Skopiuj rozpakowany folder **`pl-PL`** do `mod\0000_core\lang`. Jeśli w tym miejscu jest już folder `pl-PL`, najpierw przenieś go w bezpieczne miejsce poza katalog gry.
+5. Uruchom VPet, kliknij zwierzaka prawym przyciskiem myszy i wybierz **System → Settings → Graphics**. Na liście **Language** wybierz **`pl-PL`** i uruchom VPet ponownie.
+
+Przykładowa ścieżka po rozpakowaniu to `mod\0000_core\lang\pl-PL\Base2306.lps`.
+
+### Nazwy opcji w grze
+
+Kliknij zwierzaka prawym przyciskiem myszy. Po otwarciu ustawień wybierz zakładkę modów, aby włączyć spolszczenie z Warsztatu, lub zakładkę grafiki, aby zmienić język. Lista **Language** zachowuje angielską nazwę.
+
+| Język menu | Jak otworzyć ustawienia | Zakładka modów | Włącz mod | Zakładka grafiki |
+| --- | --- | --- | --- | --- |
+| Angielski | System → Settings | MOD Management | Enable | Graphics |
+| Chiński uproszczony | 系统 → 设置面板 | MOD管理 | 启用该模组 | 图形 |
+| Chiński tradycyjny | 系統 → 設定選單 | 模組管理 | 啟用本模組 | 顯示 |
+| Polski | System → Ustawienia | Mody | Włącz | Grafika |
 
 ## Co jest po polsku?
 
@@ -16,32 +51,16 @@ Nieoficjalne polskie tłumaczenie [VPet-Simulator na Steam](https://store.steamp
 
 Wydanie **1.0.0** sprawdzono z kompilacją Steam **27659208**. W 39 plikach językowych znajdują się tłumaczenia wszystkich 3451 unikalnych wpisów z angielskiego katalogu tej wersji oraz dwa dodatkowe wpisy modułu podstawowego. Część napisów wbudowanych w program, tekst na grafikach i treści z innych modów mogą pozostać w oryginale.
 
-## Instalacja w Windows
-
-1. **Zamknij VPet**, również jeśli działa w zasobniku systemowym obok zegara.
-2. [Pobierz plik `VPet-Polski.zip`](https://github.com/moreusz-svg/VPet-Polski/releases/latest/download/VPet-Polski.zip) i wybierz **Wyodrębnij wszystkie**.
-3. W bibliotece Steam kliknij prawym przyciskiem myszy **VPet-Simulator** i wybierz **Zarządzaj → Przeglądaj pliki lokalne**.
-4. W folderze gry otwórz `mod\0000_core\lang`. Skopiuj do niego cały rozpakowany folder **`pl-PL`**. Jeżeli folder o tej nazwie już istnieje, najpierw przenieś go w bezpieczne miejsce poza katalog gry.
-5. Uruchom VPet i kliknij zwierzaka prawym przyciskiem myszy. Otwórz ustawienia zgodnie z tabelą poniżej. Na liście **Language** wybierz **`pl-PL`**, a następnie zamknij i ponownie uruchom VPet.
-
-| Obecny język gry | Gdzie znaleźć listę Language |
-| --- | --- |
-| Angielski | System → Settings → Graphics |
-| Chiński uproszczony | 系统 → 设置面板 → 图形 |
-| Chiński tradycyjny | 系統 → 設定選單 → 顯示 |
-| Polski | System → Ustawienia → Grafika |
-
-### Prawidłowa ścieżka od folderu gry
-
-```text
-mod\0000_core\lang\pl-PL\Base2306.lps
-```
-
 ## Najczęstsze pytania
 
 **Dlaczego nie widzę `pl-PL` na liście?**
 
-Sprawdź, czy po rozpakowaniu nie powstał dodatkowy folder, np. `pl-PL\pl-PL`. Pliki `.lps` muszą leżeć bezpośrednio w pierwszym folderze `pl-PL`. Zamknij VPet całkowicie i uruchom ponownie. Język wybiera się w oknie VPet.
+- **Warsztat Steam** — sprawdź, czy Steam zakończył pobieranie i czy **VPet po polsku** jest włączony w **MOD Management**. Po włączeniu moda zamknij VPet całkowicie i uruchom go przez Steam.
+- **Plik ZIP** — sprawdź, czy pliki `.lps` leżą bezpośrednio w folderze `pl-PL`. Jeśli widzisz `pl-PL\pl-PL`, przenieś pliki z wewnętrznego folderu do zewnętrznego. Uruchom VPet ponownie.
+
+**Jak przejść z wersji ZIP na Warsztat Steam?**
+
+W VPet wybierz inny język, np. `en`, i zamknij grę. Przenieś folder `mod\0000_core\lang\pl-PL` poza katalog gry jako kopię zapasową. Następnie wykonaj [kroki instalacji przez Steam](#warsztat-steam).
 
 **Jak przesunąć Lolis i zostawić ją w wybranym miejscu?**
 
@@ -49,11 +68,14 @@ Przytrzymaj lewy przycisk myszy na jej głowie. Gdy się podniesie, przeciągnij
 
 **Co zrobić po aktualizacji gry?**
 
-Jeśli zniknął język polski, sprawdź folder `pl-PL` i ponownie skopiuj go z [najnowszego wydania](https://github.com/moreusz-svg/VPet-Polski/releases/latest). Nowe funkcje gry mogą wymagać kolejnej wersji tłumaczenia.
+Jeśli zniknął język polski, sprawdź, czy mod z Warsztatu jest włączony. Przy instalacji ręcznej możesz ponownie skopiować folder `pl-PL` z [najnowszego wydania](https://github.com/moreusz-svg/VPet-Polski/releases/latest). Nowe funkcje gry mogą wymagać kolejnej wersji tłumaczenia.
 
 **Jak usunąć spolszczenie?**
 
-Wybierz inny język, np. `en`, zamknij VPet i przenieś folder `mod\0000_core\lang\pl-PL` poza katalog gry. Jeśli wcześniej używano innego polskiego tłumaczenia, przywróć jego kopię.
+Najpierw wybierz inny język, np. `en`, i zamknij VPet.
+
+- **Warsztat Steam** — anuluj subskrypcję na [stronie moda](https://steamcommunity.com/sharedfiles/filedetails/?id=3865669235).
+- **Plik ZIP** — przenieś folder `mod\0000_core\lang\pl-PL` poza katalog gry. Jeśli wcześniej używano innego polskiego tłumaczenia, przywróć jego kopię.
 
 ## Zgłoszenia i autorzy
 
