@@ -1,0 +1,457 @@
+尝试加载游戏MOD#Ładowanie modów gry:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+你知道吗? 鼠标右键可以打开菜单栏#Czy wiesz/com że menu możesz otworzyć prawym przyciskiem myszy?:|
+如果你觉得目前功能太少,那就多挂会机. 宠物会自己动的#Zostaw zwierzaka na pulpicie na dłużej. Z czasem sam zacznie się poruszać.:|
+你知道吗? 你可以在设置里面修改游戏的缩放比例#Powiększenie zwierzaka możesz zmienić w ustawieniach.:|
+想要宠物不乱动? 设置里可以设置智能移动或者关闭移动#Chcesz/com żebym została na miejscu? Wybierz Ustawienia → Interakcje i wyłącz „Samodzielny ruch”.:|
+有建议/游玩反馈? 来 菜单-系统-反馈中心 反馈吧#Masz pomysł lub uwagi do gry? W menu wybierz System → Opinie i zgłoszenia.:|
+你现在乱点说话是说话系统的一部分,不过还没做,在做了在做了ing#Klikasz na chybił trafił/com a ja gadam? Taki jest plan. Pracujemy nad tym!:|
+你添加了虚拟主播模拟器和虚拟桌宠模拟器到愿望单了吗? 快去加吧#Masz już VUP-Simulator i VPet-Simulator na liście życzeń? Dodaj je!:|
+这游戏开发这么慢,都怪画师太咕了#Prace nad grą tak się ślimaczą/com bo grafik ciągle odkłada wszystko na później.:|
+长按脑袋拖动桌宠到你喜欢的任意位置#Przytrzymaj lewy przycisk myszy na mojej głowie. Gdy się podniosę/com przeciągnij mnie i puść przycisk.:|
+欢迎加入 虚拟主播模拟器群 430081239#Zapraszamy do grupy VUP-Simulator w QQ. Numer grupy to 430081239.:|
+关注 {0} 谢谢喵#Zaobserwuj {0}. Dzięki/com miau!:|
+尝试加载动画和生成缓存#Wczytywanie animacji i tworzenie pamięci podręcznej:|
+正在加载CGPT#Ładowanie CGPT:|
+设置#Ustawienia:|
+图形#Grafika:|
+快速切换#Szybkie przełączniki:|
+置于顶层#Zawsze na wierzchu:|
+将桌宠置于顶层#Włącz:|
+鼠标将会穿过桌宠到下方内容,不打扰操作\r该选项#Kliknięcia trafią do okna pod zwierzakiem.\rWyłącz tę opcję/com aby móc przeciągać zwierzaka myszką.:|
+鼠标穿透#Przepuszczanie kliknięć:|
+添加快速切换小标,切换顶层或穿透#Pokaż mały przycisk do przełączania trybów „Zawsze na wierzchu” i „Przepuszczanie kliknięć”.:|
+添加小标,快速切换顶层或穿透#Pokaż przycisk szybkiego przełączania:|
+更高缩放#Większa skala:|
+支持更大缩放倍率#Zezwól na większe powiększenie:|
+解锁缩放限制#Zwiększ maksymalne powiększenie:|
+缩放等级#Powiększenie:|
+主题#Motyw:|
+字体#Czcionka:|
+启动位置#Pozycja początkowa:|
+退出位置#Ostatnia pozycja:|
+游戏退出位置为下次桌宠启动出现的位置#VPet zapamięta pozycję zwierzaka przy zamykaniu i przywróci ją po uruchomieniu.:|
+X轴#Oś X:|
+Y轴#Oś Y:|
+当前位置#Bieżąca pozycja:|
+消息框#Okno wiadomości:|
+将消息框置于外部#Pokaż wiadomości w osobnym oknie:|
+开机启动#Autostart:|
+该游戏随着开机启动该程序\r如需卸载游戏\r请关闭该选项#Uruchamiaj grę po zalogowaniu do systemu.\rWyłącz tę opcję przed odinstalowaniem gry.:|
+从Steam启动#Uruchamiaj przez Steam:|
+从Steam启动该游戏, 统计时长不能停#Uruchamia VPet przez Steam i pokazuje go jako aktywną grę.:|
+宠物动画#Animacja zwierzaka:|
+动画描述动画描述动画描述动画描述动画描述#Opis animacji:|
+加载的宠物动画,重启后生效#Zmiana animacji zwierzaka zacznie obowiązywać po ponownym uruchomieniu gry.:|
+重启软件以应用更改#Uruchom grę ponownie/com aby zastosować zmiany.:|
+系统#System:|
+自动保存频率#Automatyczny zapis:|
+在指定时间后自动保存游戏数据#Zapisuj grę automatycznie po upływie ustawionego czasu.:|
+关闭自动保存#Wyłącz automatyczny zapis:|
+每5分钟一次#Co 5 minut:|
+每10分钟一次#Co 10 minut:|
+每20分钟一次#Co 20 minut:|
+每半小时一次#Co pół godziny:|
+每小时一次#Co godzinę:|
+从备份中还原#Przywróć kopię zapasową:|
+虚拟桌宠模拟器在每次保存的时候都会备份上次储存的存档, 当原始存档丢失,受损或误操作时, 就可以还原他们#Przy każdym zapisie VPet tworzy kopię poprzedniego stanu gry. Tutaj możesz ją przywrócić/com jeśli oryginalny plik zaginie lub ulegnie uszkodzeniu.:|
+备份数量#Liczba kopii zapasowych:|
+加载存档#Wczytaj zapis:|
+加载#Wczytaj:|
+加载上次保存的存档#Wczytaj najnowszy zapis:|
+聊天设置#Ustawienia czatu:|
+使用ChatGPT进行聊天等相关设置#Ustawienia rozmów z użyciem ChatGPT:|
+使用模式#Tryb czatu:|
+相关功能#Powiązane funkcje:|
+使用从ChatGPT\r申请的的API#Użyj własnego klucza\rAPI ChatGPT:|
+需要去OpenAI官网申请#Klucz API możesz uzyskać na stronie OpenAI.:|
+使用桌宠开发者\r提供的免费API#Użyj bezpłatnego API\rod twórców VPet:|
+需遵循相关协议法律法规并有聊天字数限制#Obowiązują warunki usługi/com przepisy prawa i limit długości wiadomości.:|
+初始化桌宠聊天程序#Uruchom czat VPet:|
+互动#Interakcje:|
+互动设置#Ustawienia interakcji:|
+游戏互动相关设置#Aby przenieść zwierzaka/com przytrzymaj lewy przycisk myszy na jego głowie i przeciągnij go w wybrane miejsce.:|
+启用后桌宠会有状态变化,需要按时投喂等#Zmiany stanu i karmienie:|
+启用数据计算,桌宠会有状态变化,需要按时投喂等.\r如果嫌麻烦可以关掉#Stan zwierzaka będzie się zmieniać. Trzeba będzie go m.in. regularnie karmić.\rW każdej chwili możesz wyłączyć tę opcję.:|
+当玩家在指定时间未对桌宠进行交互的时候,智能禁用移动功能\r将在下次交互时解除#Po określonym czasie bez interakcji zwierzak przestanie się poruszać.\rZacznie ponownie przy następnej interakcji.:|
+当关闭数据计算时\r桌宠显示的状态#Stan przy wyłączonych\rzmianach statystyk:|
+启用桌宠移动#Samodzielny ruch:|
+启用移动互动,桌宠会在屏幕上乱动,移动互动概率为普通互动的一半.\r如果嫌麻烦可以关掉#Pozwala zwierzakowi samodzielnie chodzić po ekranie.\rPo wyłączeniu nadal możesz przeciągać go myszką za głowę.:|
+智能移动#Inteligentny ruch:|
+智能移动判断时间间隔#Czas do zatrzymania:|
+30 秒#30 sekund:|
+1 分钟#1 minuta:|
+2 分钟#2 minuty:|
+5 分钟#5 minut:|
+10 分钟#10 minut:|
+20 分钟#20 minut:|
+30 分钟#30 minut:|
+40 分钟#40 minut:|
+50 分钟#50 minut:|
+60 分钟#60 minut:|
+数据计算#Zmiany statystyk:|
+显示状态#Wyświetlany stan:|
+桌宠移动#Ruch zwierzaka:|
+计算间隔#Odstęp między obliczeniami:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加.\r间隔越大越不容易打扰到当前工作#Krótszy odstęp między obliczeniami oznacza częstsze interakcje.\rDłuższy odstęp pozwala spokojniej pracować.:|
+互动周期#Cykl interakcji:|
+每分钟计算#Odświeżanie statystyk :|
+次数值变化# razy na minutę:|
+大约#Samodzielna aktywność co ok. :|
+分钟左右主动进行一次互动(走路发呆爬墙等)# min:|
+互动周期决定在交互结束后大约经历多少计算间隔后再次进行自主行动#Określa/com ile cykli obliczeń musi upłynąć/com zanim zwierzak ponownie sam coś zrobi.:|
+操作设置#Ustawienia sterowania:|
+游戏操作相关设置#Ustaw/com jak długo trzeba przytrzymać lewy przycisk myszy/com by podnieść zwierzaka.:|
+长按间隔#Czas przytrzymania:|
+桌宠名字#Imię zwierzaka:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加\r间隔越大越不容易打扰到当前工作#Przytrzymaj lewy przycisk myszy na głowie zwierzaka.\rGdy zwierzak się podniesie/com przeciągnij go i puść przycisk.\rKrótszy czas ułatwia chwytanie. Krótkie kliknięcie nadal służy do głaskania.:|
+{0:F2} 秒#{0:F2} s:|
+自定#Własne:|
+自定义链接#Własne skróty:|
+在自定栏添加快捷方式/网页/快捷键, 可以便携启动想要的功能#Dodaj skróty do programów i stron internetowych/com aby otwierać je bezpośrednio z menu zwierzaka.:|
+键盘快捷键编写方法请参考#Zasady zmiany skrótów znajdziesz w sekcji:|
+键盘快捷键 通用注解#„Oznaczenia klawiszy”.:|
+右键进行排序/删除等操作#Kliknij prawym przyciskiem myszy/com by zmienić kolejność/com usunąć skrót lub wyświetlić inne opcje.:|
+添加新链接#Dodaj skrót:|
+保存设置#Zapisz ustawienia:|
+诊断#Diagnostyka:|
+诊断与反馈#Diagnostyka i opinie:|
+选择要发送给 LBGame 的诊断数据,诊断数据用于保护和及时更新 虚拟桌宠模拟器, 解决问题并改进产品.#Dane diagnostyczne wysyłane do LBGame pomagają twórcom aktualizować VPet/com usuwać błędy i ulepszać grę.:|
+无论选择哪个选项,游戏都可以安全正常地运行.#Gra będzie działać poprawnie niezależnie od wybranej opcji.:|
+获取有关这些设置的更多信息#Więcej informacji o tych ustawieniach:|
+发送诊断数据: 发送游戏存档, 包括饱腹,状态等各种游戏内\r数据. 可能会包括该游戏内存和CPU使用情况#Wysyłaj dane diagnostyczne. Obejmują one zapis gry ze statystykami i stanem zwierzaka.\rMogą też zawierać informacje o zużyciu pamięci i procesora przez grę.:|
+不发送诊断数据: 适用于启用修改器,修改过游戏数据等不\r符合分析数据条件. 或不希望提供游戏数据的玩家#Nie wysyłaj danych diagnostycznych. Wybierz tę opcję/com jeśli korzystasz ze zmodyfikowanej gry\rlub chcesz zachować dane gry wyłącznie dla siebie.:|
+反馈频率#Częstotliwość zgłoszeń:|
+VOS 应寻求我反馈按以下频率#Jak często VOS ma prosić Cię o opinię?:|
+每 两百 周期一次#Co 200 cykli:|
+每 五百 周期一次#Co 500 cykli:|
+每 一千 周期一次#Co 1000 cykli:|
+每 两千 周期一次#Co 2000 cykli:|
+每 五千 周期一次#Co 5000 cykli:|
+每 一万 周期一次#Co 10 000 cykli:|
+每 两万 周期一次#Co 20 000 cykli:|
+MOD管理#Mody:|
+模组作者: #Autor moda: :|
+模组版本: #Wersja moda: :|
+游戏版本: #Wersja gry: :|
+MOD介绍#Opis moda:|
+内容#Zawartość:|
+所在文件夹#Otwórz folder:|
+启用该模组#Włącz:|
+停用该模组#Wyłącz:|
+更新至Steam#Zaktualizuj w Warsztacie Steam:|
+创意工坊页面#Strona Warsztatu Steam:|
+MOD设置#Ustawienia moda:|
+启用代码插件#Włącz wtyczkę:|
+启用该模组的代码内容,不能保证系统安全性#Włączenie kodu tego moda może zagrozić bezpieczeństwu systemu.:|
+关于#Informacje:|
+游戏策划#Projekt gry:|
+UI&程序#Interfejs i programowanie:|
+动画绘制#Animacje:|
+开源项目#Projekty open source:|
+项目页面#Strona projektu:|
+相关链接#Powiązane linki:|
+虚拟主播模拟器#VUP-Simulator:|
+相关群#GitHub:|
+用户名#Nazwa użytkownika:|
+版本#Wersja:|
+激活#Aktywacja:|
+制作组名单#Zespół twórców:|
+杨远洛里斯#YoungerLoris:|
+广大MOD作者#Autorzy modów:|
+洛里斯杨远#LorisYounger:|
+Git贡献名单#Współtwórcy na GitHubie:|
+叶书天#Ye Shutian:|
+查看引用名单#Lista źródeł:|
+访问Steam页面#Strona Steam:|
+访问Github页面#Strona na GitHubie:|
+由于游戏暂未开发完毕,该名单并非完整名单.将在正式版完成前修改#Lista jest jeszcze niepełna/com bo prace nad grą nadal trwają.:|
+默认虚拟桌宠#Domyślny zwierzak:|
+vup#Domyślny zwierzak:|
+P猫#Kot P:|
+虚拟主播模拟器默认人物形象#Domyślna postać z VUP-Simulator:|
+置于底层#Zawsze w tle:|
+快捷方式: 选择文件位置#Wybierz plik/com do którego ma prowadzić skrót:|
+快捷键: 捕获按键#Naciśnij klawisze skrótu:|
+删除#Usuń:|
+显示名称#Wyświetlana nazwa:|
+快捷键或文件位置或网站链接#Skrót klawiszowy/com ścieżka do pliku lub adres strony:|
+游戏版本#Wersja gry :|
+已通过Steam[{0}]激活服务注册#Aktywowano przez Steam [{0}]:|
+ (兼容)# (zgodna):|
+系统自带#Wbudowany:|
+food#Jedzenie:|
+image#Obrazy:|
+lang#Pakiet językowy:|
+pet#Animacje:|
+text#Zestaw dialogów:|
+更好买#BetterBuy:|
+商品分类#Kategoria produktów:|
+全部#Wszystkie:|
+收藏#Ulubione:|
+正餐#Dania główne:|
+零食#Przekąski:|
+饮料#Napoje:|
+功能性#Przedmioty użytkowe:|
+药品#Leki:|
+排序方式#Sortuj według:|
+按名字#Nazwa:|
+按价格#Cena:|
+按饱腹度#Sytość:|
+按口渴度#Nawodnienie:|
+按体力#Energia:|
+按心情#Nastrój:|
+按健康#Zdrowie:|
+升序#Rosnąco:|
+降序#Malejąco:|
+停止工作#Zakończ pracę:|
+详细#Szczegóły:|
+宠物已经生病, 通过服用药物可以恢复#Zwierzak zachorował. Możesz mu pomóc/com podając lekarstwo.:|
+已关闭数据计算, 可放心挂机#Zmiany statystyk są wyłączone. Możesz spokojnie odejść od komputera.:|
+金钱#Pieniądze:|
+经验#PD:|
+体力#Energia:|
+心情#Nastrój:|
+饱腹度#Sytość:|
+口渴度#Nawodnienie:|
+投喂#Sklep:|
+面板#Stan:|
+睡觉#Śpij:|
+学习#Ucz się:|
+工作#Pracuj:|
+文案#Pisz teksty:|
+直播#Transmituj na żywo:|
+睡觉中#Śpi:|
+学习中#Nauka:|
+工作中#Praca:|
+文案中#Pisanie tekstów:|
+直播中#Transmisja na żywo:|
+和桌宠说#Wyślij wiadomość:|
+按 Ctrl+Enter 发送#Naciśnij Ctrl+Enter/com aby wysłać:|
+正在加载游戏\n该步骤可能会耗时比较长\n请耐心等待#Wczytywanie gry\nTo może chwilę potrwać.\nProszę czekać.:|
+退出桌宠#Zakończ:|
+开发控制台#Konsola:|
+反馈中心#Opinie i zgłoszenia:|
+设置面板#Ustawienia:|
+吃饭#Jedzenie:|
+喝水#Napoje:|
+吃饭中#Jedzenie:|
+喝水中#Picie:|
+虚拟桌宠模拟器#VPet-Simulator:|
+点击此处开关鼠标穿透\n右键开关置于顶层\n长按挪动位置\n可在设置中关闭#Kliknij/com aby przełączyć przepuszczanie kliknięć.\nPrawym przyciskiem zmienisz tryb „Zawsze na wierzchu”.\nPrzytrzymaj i przeciągnij/com aby przesunąć.\nPrzełącznik możesz wyłączyć w ustawieniach.:|
+操作教程#Poradniki:|
+重置位置与状态#Przywróć pozycję i stan:|
+桌宠重置成功#Przywrócono pozycję i stan zwierzaka.:|
+上传至Steam#Opublikuj w Warsztacie Steam:|
+ (版本高)# (nowsza wersja):|
+plugin#Wtyczki:|
+感谢以下MOD开发人员#Dziękujemy twórcom następujących modów:|
+DLL引用名单#Lista bibliotek DLL:|
+桌宠管理开发控制台#Konsola deweloperska:|
+动画列表#Lista animacji:|
+双击查看动画效果#Kliknij dwukrotnie/com aby zobaczyć animację:|
+选择状态模式:#Stan::|
+动画播放#Odtwarzanie animacji:|
+双击添加/移除播放列表内容#Kliknij dwukrotnie/com aby dodać animację do listy odtwarzania lub ją z niej usunąć.:|
+显示逻辑#Logika wyświetlania:|
+双击运行显示效果#Kliknij dwukrotnie/com aby obejrzeć efekt.:|
+说话#Mów:|
+输入要说的话,按说话键发送#Wpisz tekst i kliknij „Mów”/com aby zwierzak go wypowiedział.:|
+选择说话类型:#Animacja::|
+在这里输入要说话的内容#Wpisz wypowiedź zwierzaka:|
+距离查看器#Podgląd odległości:|
+启动距离查看器#Uruchom podgląd odległości:|
+屏幕边缘距离#Odległość od krawędzi ekranu:|
+左侧#Lewa krawędź:|
+右侧#Prawa krawędź:|
+上侧#Górna krawędź:|
+下侧#Dolna krawędź:|
+未翻译文档#Nieprzetłumaczone teksty:|
+导出未翻译文档#Eksportuj nieprzetłumaczone teksty:|
+反馈与错误提交#Opinie i zgłaszanie błędów:|
+类型:#Typ::|
+需要反馈的类型#Wybierz rodzaj zgłoszenia:|
+游戏内报错#Błąd w grze:|
+逻辑计算错误#Błąd w obliczeniach:|
+数值设计不合理#Niewłaściwe wartości statystyk:|
+玩法与功能建议#Sugestie dotyczące rozgrywki i funkcji:|
+游玩心得分享#Podziel się wrażeniami z gry:|
+描述:#Opis::|
+对于反馈的详细描述#Szczegółowy opis zgłoszenia:|
+详细描述\reg:如何触发这个报错#Opisz problem dokładniej/com\rnp. jak wywołać błąd.:|
+内容:#Treść::|
+提交:#Załączniki::|
+上传游戏存档#Załącz zapis gry:|
+联系:#Kontakt::|
+提供联系方式以获得反馈,可不填#Jeśli chcesz otrzymać odpowiedź/com podaj dane kontaktowe.:|
+提供联系方式以获得反馈,可不填\reg:QQ430081239#Opcjonalnie podaj adres do kontaktu/com\rnp. service@exlb.net:|
+提交#Prześlij:|
+玩家取消上传存档#Anulowano wysyłanie zapisu gry.:|
+秒#s:|
+停止#Zatrzymaj :|
+当前已{0}#{0} od :|
+您的桌宠等级不足{0}/{2}\n无法进行{1}#Zbyt niski poziom zwierzaka ({0}/!{2}).\nNiedostępna czynność: {1}:|
+{0}取消#Anuluj {0}:|
+搜索商品#Wyszukaj produkty:|
+购买后不自动关闭窗口#Nie zamykaj okna po zakupie:|
+凉茶#Zimna herbata:|
+购买#Kup:|
+经验值#PD:|
+健康#Zdrowie:|
+怕上火，喝广东咖啡！#Za gorąco? Spróbuj ziołowej herbaty z Guangdong!:|
+收藏食物#Dodaj do ulubionych:|
+物品详情#Szczegóły przedmiotu:|
+椰汁#Mleko kokosowe:|
+白白胖胖，曲线圆润，要喝不加香油的椰O牌椰汁#Białe/com okrągłe/com pękate… Kto się skusi na mleko kokosowe?:|
+果汁#Sok owocowy:|
+那个那个那个那个果汁分你一半#Podzielę się z Tobą tym/com tym… no tym sokiem!:|
+可乐#Cola:|
+蓝色那个在日用品区谢谢#Ten niebieski znajdziesz w dziale z chemią gospodarczą. Proszę bardzo.:|
+盐汽水#Słona woda gazowana:|
+我一口盐汽水！#Łyk słonej oranżady na ochłodę!:|
+维他奶#Napój sojowy Vitasoy:|
+点止汽水咁简单#To coś więcej niż zwykły napój!:|
+雷碧#LeiBi:|
+透心扬，心飞凉#Cytrynowe orzeźwienie aż po czubki uszu!:|
+ab钙奶#Mleko z wapniem AB:|
+健康美味，经济实惠#Zdrowe/com smaczne i niedrogie.:|
+速效救心丸#Tabletki nasercowe:|
+急急急，等下有得你急的。#Spokojnie/com jeszcze zdążysz się zdenerwować!:|
+阿司匹林#Aspiryna:|
+发烧去医院经常见的药，从小到大都不懂为什么长得和螺丝头一样#Od dziecka zastanawiam się/com czemu te tabletki na gorączkę wyglądają jak łebki śrubek.:|
+香煎牛仔骨#Smażone żeberka wołowe:|
+好感度#Przywiązanie:|
+开瓶红酒吧，上流#Otwórzmy do tego czerwone wino. Pełna elegancja!:|
+布洛芬缓释胶囊#Ibuprofen o przedłużonym uwalnianiu:|
+在以前的大瘟疫时代，曾经作为货币使用，最高的时候价值连城#W czasach wielkiej zarazy służył ponoć za walutę. W szczycie epidemii był na wagę złota!:|
+大力丸#Pigułka siły:|
+加入千年老山参，野生蜂王浆，人形何首乌，极品燕窝，九天贡胶，御用藏红花，天山雪莲，七彩灵芝，古墓牛黄，深海龙涎香，全部融于一炉。不止这些，更加入1米长的虫草，5米长的象拔蚌，剑齿虎骨，爱新觉罗紫河车，火星朝露水，黑玉断续膏，女娲的唾液，亚当的肋骨！#W jednym kociołku połączono tysiącletni żeń-szeń/com mleczko pszczele/com rdest w kształcie człowieka/com jaskółcze gniazda/com cesarski szafran/com śnieżny lotos/com siedmiobarwną lakownicę/com bezoar ze starego grobowca i ambrę z głębin. Do tego metrowy maczużnik/com pięciometrowy małż/com kość tygrysa szablozębnego/com poranna rosa z Marsa/com maść z czarnego jadeitu/com ślina bogini Nüwy i żebro Adama!:|
+西冷牛排#Stek z rostbefu:|
+开瓶拉菲吧，上流#Do tego butelka Lafite. Pełna elegancja!:|
+煎西冷牛排#Smażony stek z rostbefu:|
+开瓶可乐吧，上流#Do tego butelka coli. Pełna elegancja!:|
+脑黑金#Złoty mózg:|
+过年过节不收礼！__________！(3分)#„Na święta nie przyjmujemy prezentów/com chyba że to ______!” Uzupełnij hasło za 3 punkty.:|
+红烧牛肉#Duszona wołowina:|
+不是4块钱的，请放心#Spokojnie/com to nie ta za cztery dolary.:|
+辣子鸡#Pikantny kurczak:|
+当红辣子鸡哟#Ale z niego gorący kąsek!:|
+酸菜鱼#Ryba z kiszoną kapustą:|
+人人皆是酸菜鱼#W każdym z nas jest trochę takiej ryby.:|
+健胃整肠丸#Tabletki na żołądek:|
+这是什么？肚子疼？来两粒。这是什么？拉肚子？来两粒#Boli brzuszek? A może coś Ci zaszkodziło? Znowu te same pastylki!:|
+烧鹅#Pieczona gęś:|
+官方特意调整成鹅的，这让我文案不好做啊，我就要在这里写上烧鸡两个大字！#Twórcy uparli się na gęś/com a ja już mam gotowy opis kurczaka! To napiszę tu wielkimi literami „PIECZONY KURCZAK”!:|
+红烧狮子头#Duszone klopsiki wieprzowe:|
+芋头西米露#Deser z taro i tapioki:|
+沙拉#Sałatka:|
+沙拉沙拉啦啦啦#Sałatka/com sałatka/com sza-la-la-la!:|
+东坡肘子#Golonka Dongpo:|
+小知识：东坡肘子其实并非苏东坡之功，而是其妻子王弗的妙作#Podobno przepis na golonkę Dongpo wymyśliła Wang Fu/com żona poety Su Dongpo.:|
+罗宋汤#Barszcz:|
+咲夜！“给我吃!”#Sakuya! „Masz/com zjedz!”:|
+披萨#Pizza:|
+不要放菠萝！！！#Tylko nie dodawaj ananasa!!!:|
+盐焗鸡#Kurczak pieczony w soli:|
+谁说的腌鸡！站出来！#Kto powiedział/com że marynowany? Przyznać się!:|
+番茄意面#Makaron z sosem pomidorowym:|
+只要不是巧克力酱什么都好说。。#Wszystko mi pasuje/com byle sos był inny niż czekoladowy…:|
+梅菜扣肉#Boczek z kiszonymi warzywami:|
+不会咬人的谢谢#Spokojnie/com nie ugryzie!:|
+麻婆豆腐#Mapo tofu:|
+麻婆豆腐之所以叫麻婆豆腐是因为麻婆喜欢吃#Skąd nazwa mapo tofu? Bo Mapo uwielbia je jeść!:|
+666感冒灵颗粒#Granulat na przeziębienie 666:|
+老牌子，值得信任，有妈妈的味道。#Stara/com sprawdzona marka. Smak jak u mamy.:|
+芝士焗虾#Krewetki zapiekane z serem:|
+焗虾闭嘴#Krewetki/com do pieca i ani słowa!:|
+华夫饼#Gofry:|
+蜜饼！小刻最爱！#Gofry z miodem! Ulubiony przysmak Ceobe!:|
+纸包鸡#Kurczak zawinięty w papier:|
+纸包鸡包纸包鸡包鸡包纸#Papier owija kurczaka/com kurczak owija papier/com a papier… Zaraz/com jak to szło?:|
+南瓜吐司#Tosty z dynią:|
+加了南瓜！是的！我加了南瓜！#Z dynią! Tak/com dodałam dynię!:|
+酿豆腐#Faszerowane tofu:|
+你中有我，我中有你#Ja w Tobie/com Ty we mnie.:|
+三明治#Kanapka:|
+两面包夹芝士#Dwie kromki chleba/com a między nimi ser.:|
+鸡翅#Skrzydełka z kurczaka:|
+红烧翅膀~我喜欢吃~#Duszone skrzydełka/com jak ja was lubię! ♪:|
+面包#Chleb:|
+你还记得你吃过多少块面包吗#Pamiętasz/com ile kromek chleba udało Ci się zjeść?:|
+汉堡#Hamburger:|
+还想要汉O王？这价格不是华O士已经对你很好了。#Marzy Ci się burger z królewskiej sieciówki? Za tę cenę i tak masz szczęście!:|
+臭豆腐#Śmierdzące tofu:|
+闻起来臭，吃起来也臭，就是越吃越香。#Śmierdzi/com gdy je wąchasz/com i śmierdzi/com gdy je jesz. A z każdym kęsem smakuje coraz lepiej!:|
+压缩饼干#Sprasowane herbatniki:|
+饼干.rar#Herbatniki.rar:|
+钙片#Wapń w tabletkach:|
+郑重声明，本产品与同名影视产品没有一点关系。#Oświadczamy uroczyście/com że zbieżność nazwy z tytułem filmu jest przypadkowa.:|
+土力架#Soickers:|
+横扫自己，做回饥饿#Zjedz Soickersa/com a wróci głód!:|
+炸鸡腿#Smażone udko kurczaka:|
+你每吃一个炸鸡腿，就有0.5只鸡受到伤害。保护鸡鸡，从一次吃两个炸鸡腿做起！#Na każde zjedzone udko przypada pół poszkodowanego kurczaka. Chroń kurczaki/com jedz udka parami!:|
+黄牛#Żółty Byk:|
+放心，喝他的饮料不是他出钱你出命#Spokojnie/com po tym napoju będziesz żyć!:|
+猪肉脯#Suszona wieprzowina:|
+你感觉在吃牛皮。。#Jakbym żuła podeszwę…:|
+能量饮料#Napój energetyczny:|
+能量饮料能够瞬间给予角色40点能量加成。使用时执行某些动作将会取消使用，有4秒使用时间。（以上都没有）#Dodaje 40 punktów energii. Wypicie trwa 4 sekundy/com a niektóre czynności mogą je przerwać. (Właśnie to wszystko zmyśliłam).:|
+维生素C含片#Pastylki z witaminą C:|
+本产品为保健品不能代替药品#Suplement diety nie zastępuje leków.:|
+大鹏特饮#Specjalny napój Dapeng:|
+困了累了，大鹏特饮#Zasypiasz na siedząco? Czas na Dapeng!:|
+巧克力#Czekolada :|
+纵享丝滑#Rozpływa się w ustach.:|
+冰激凌#Lody w rożku:|
+中国人免费领#Dla Chińczyków za darmo.:|
+咖啡饮料#Napój kawowy:|
+不小心倒在键盘上效果更好哦！#Najlepiej działa po przypadkowym rozlaniu na klawiaturę!:|
+核桃仁#Orzechy włoskie:|
+这次不用自己带锤子了#Tym razem młotek możesz zostawić w domu.:|
+瓜子#Pestki melona:|
+嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱#Chrup/com chrup/com chrup/com chrup/com chrup/com chrup/com chrup/com chrup… Chrup!:|
+火腿肠#Parówka szynkowa:|
+肉做的棒子#Mięso w kształcie pałeczki.:|
+爆米花#Popcorn:|
+电影必备，吃不完也要买#Bez popcornu nie ma seansu. Nawet jeśli nie dasz rady zjeść całego!:|
+散射雪糕#Potrójne lody:|
+三倍的快乐#Potrójne szczęście:|
+奶糖#Toffi:|
+小白兔牌#Marka Biały Króliczek.:|
+薯片#Chipsy ziemniaczane:|
+开趴必备#Niezbędne na imprezę:|
+雪饼#Krakersy ryżowe:|
+小时候的一口吃不下#Kiedy byłam mała/com taki krakers nie mieścił mi się w buzi.:|
+娃仔小馒头#Bułeczki mantou:|
+这是我们的宝贝~~#Nasze małe skarby!:|
+牛扎糖#Nugat:|
+好甜，像你一样#Słodki jak Ty!:|
+泡泡糖#Guma balonowa:|
+就吹吧你#Dmuchaj/com ile sił!:|
+花生米#Orzeszki ziemne:|
+但凡有一粒花生米。。。#Gdyby tak został choć jeden orzeszek…:|
+老冰棍#Lody na patyku:|
+厂家正在考虑与辐射4联动中#Producent rozważa współpracę z twórcami Fallouta 4.:|
+小布丁#Lody mleczne:|
+没关系，小小的也很好吃#Małe też potrafią być pyszne!:|
+软糖#Żelki:|
+come on baby~#No dalej/com jeszcze jeden!:|
+绿色心情#Zielony nastrój:|
+几年前还是一块钱的呜呜呜#A jeszcze parę lat temu kosztował dolara. Buuu…:|
+奶片#Tabletki mleczne:|
+希望你们永远不会知道这个药。。。#Mam nadzieję/com że nigdy nie dowiesz się o tym leku...:|
+牛板筋#Ścięgno wołowe:|
+只要来一根，大家都是好兄弟#Wystarczy podzielić się jednym szaszłykiem i już jesteśmy kumplami!:|
+戒指糖#Cukrowy pierścionek:|
+这不比那个不能吃的破石头有用多了#Przydaje się bardziej niż jakiś tam niejadalny kamień!:|
+太阳系#Układ Słoneczny:|
+没钱也能吃,可以用来拯救存档(生病), 没事别吃这个#Darmowy ratunek dla zwierzaka/com który zachorował/com gdy w portfelu było pusto. Tylko na czarną godzinę!:|
+地球#Ziemia:|
+没钱也能吃,可以用来拯救存档(饥饿/口渴不足), 没事别吃这个#Darmowy ratunek/com gdy zwierzak jest głodny lub spragniony/com a w portfelu pusto. Tylko na czarną godzinę!:|
+分钟#min:|
+钱#$:|
+未翻译文档提交#Zgłaszanie nieprzetłumaczonych tekstów:|
+{0:f1} 秒#{0:f1} s:|
+SettingWidth#850:|
+SettingMenuWidth#200:|
+Core#Mod podstawowy:|
+这是虚拟桌宠模拟器的核心运行文件,可以参考此文件编写mod#Podstawowe pliki VPet. Możesz wzorować się na nich podczas tworzenia własnych modów.:|

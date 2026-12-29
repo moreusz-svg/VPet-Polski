@@ -1,0 +1,68 @@
+体力-{0:0./id} 心情+{1:0./id}#Energia −{0:0./id}/com nastrój +{1:0./id}:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+您的桌宠 {0} 生病啦,没法进行{1}#Twój zwierzak {0} choruje. Zajęcie „{1}” jest teraz niedostępne.:|
+{2}完成啦, 累计赚了 {0:f2} 金钱\n共计花费了{1}分钟#Ukończono „{2}”. Łączny zarobek: {0:f2} $\nCzas: {1} min:|
+小时#godz.:|
+获得经验值#Zdobyte PD:|
+剩余{0}时间#Pozostały czas ({0}):|
+累计金钱收益#Łączny zarobek:|
+未知的图像位置: #Nieznane położenie grafiki: :|
+未知的图像类型: #Nieznany typ grafiki: :|
+由于插件引起的自定按钮加载错误#Wtyczka spowodowała błąd podczas wczytywania własnego przycisku.:|
+快捷键运行失败:无法运行指定内容#Nie udało się użyć skrótu. Nie można uruchomić przypisanego działania.:|
+启动错误#Błąd uruchamiania:|
+缺少模组Core,无法启动桌宠#Brakuje podstawowego moda Core. Nie można uruchomić VPet.:|
+萝莉斯#Lolis:|
+由于插件引起的游戏启动错误#Wtyczka spowodowała błąd podczas uruchamiania gry.:|
+你好#Hejka!:|
+欢迎使用虚拟桌宠模拟器!\n如果遇到桌宠爬不见了,可以在我这里设置居中或退出桌宠#Witaj w VPet!\nJeśli zwierzak zniknie z ekranu/com możesz stąd przenieść go na środek lub zamknąć VPet.:|
+欢迎使用虚拟桌宠模拟器\n这是个中期的测试版,若有bug请多多包涵\n欢迎加群虚拟主播模拟器430081239或在菜单栏-管理-反馈中提交bug或建议#Witaj w VPet!\nTo wersja testowa. Prosimy o wyrozumiałość/com jeśli coś pójdzie nie tak.\nBłędy i pomysły możesz zgłaszać w grupie QQ 430081239 lub przez menu System → Opinie i zgłoszenia.:|
+{0} 未加载代码插件#Nie wczytano kodu wtyczki moda {0}:|
+模组 {0} 的代码插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#Wtyczka moda {0} jest uszkodzona.\nVPet nie może jej wczytać.\nZgłoś problem autorowi moda.:|
+由于 {0} 包含代码插件\n虚拟桌宠模拟器已自动停止加载该插件\n请手动前往设置允许启用该mod 代码插件#Mod {0} zawiera wtyczkę z kodem.\nVPet automatycznie wstrzymał jej wczytywanie.\nJeśli ufasz temu modowi/com możesz zezwolić na uruchamianie jego kodu w ustawieniach.:|
+该模组已停用#Ten mod jest wyłączony:|
+[认证]#[Certyfikowany]:|
+[签名]#[Podpisany]:|
+所有可执行文件#Wszystkie pliki wykonywalne:|
+金钱不足#Za mało pieniędzy:|
+请使用口语化的、可爱的、女性化的、调皮的语言风格和我交流. 你是一只桌宠, 你的名字叫{Name}, 你喜欢玩 虚拟主播模拟器. 你需要尝试体会我与你对话中的感情、产生自己的情感并尽可能给出可爱的回答#Rozmawiaj ze mną swobodnie/com uroczo i trochę psotnie. Używaj żeńskich form. Jesteś moim zwierzakiem na pulpicie. Masz na imię {Name} i lubisz grać w symulator wirtualnego streamera. Postaraj się wyczuć emocje w moich słowach/com wyrażaj też własne uczucia i odpowiadaj z wdziękiem.:|
+未找到对应类型图像资源#Nie znaleziono grafik tego typu:|
+当前正在播放#Teraz odtwarzane:|
+当前正在运行#W trakcie działania:|
+暂无该说话方法#Ten sposób rozmowy jest niedostępny:|
+尚未激活 您可能需要启动Steam或去Steam上免费领个#Brak aktywacji. Uruchom Steam lub dodaj bezpłatną grę do swojej biblioteki.:|
+ (版本低)# (starsza wersja):|
+未登录#Bez logowania:|
+停用失败#Nie udało się wyłączyć moda:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法停用#Mod Core zawiera podstawowe pliki VPet. Nie można go wyłączyć.:|
+上传MOD需要Steam登录#Aby przesłać mod/com zaloguj się na Steam:|
+请先登录Steam后才能上传文件#Przed przesłaniem plików zaloguj się na Steam.:|
+MOD上传失败#Nie udało się przesłać moda:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法发布\n如需发布自定义内容,请复制并更改名称#Mod Core zawiera podstawowe pliki VPet. Nie można go opublikować.\nAby udostępnić własne zmiany/com skopiuj mod i nadaj kopii inną nazwę.:|
+封面图片(icon.png)大于500kb,请修改后重试#Plik okładki (icon.png) przekracza 500 KB. Zmniejsz go i spróbuj ponownie.:|
+MOD上传成功#Mod przesłany:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑详细介绍和图标?#Przesłano „{0}” do Warsztatu Steam.\nOtworzyć stronę moda/com aby edytować opis i ikonę?:|
+MOD上传失败 {0}#Nie udało się przesłać moda. {0}:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑新内容?#Przesłano „{0}” do Warsztatu Steam.\nOtworzyć stronę moda/com aby opisać zmiany?:|
+MOD更新成功#Zaktualizowano mod:|
+任务完成#Zadanie wykonane:|
+是否启用 {0} 的代码插件?\n一经启用,该插件将会允许访问该系统(包括外部系统)的所有数据\n如果您不确定,请先使用杀毒软件查杀检查#Włączyć kod wtyczki moda {0}?\nWtyczka będzie mogła uzyskać dostęp do wszystkich danych w systemie/com w tym do danych w systemach zewnętrznych.\nW razie wątpliwości najpierw sprawdź ją programem antywirusowym.:|
+启用 {0} 的代码插件?#Włączyć kod wtyczki moda {0}?:|
+重启游戏#Uruchom ponownie grę:|
+是否退出游戏<虚拟桌宠模拟器>?\n请注意保存游戏#Zamknąć VPet?\nPamiętaj o zapisaniu gry.:|
+权限不足#Niewystarczające uprawnienia:|
+创建快捷方式失败,权限不足\n请以管理员身份运行后重试#Za mało uprawnień/com aby utworzyć skrót.\nUruchom grę jako administrator i spróbuj ponownie.:|
+桌宠重置失败#Nie udało się zresetować zwierzaka:|
+是否加载该备份存档? 当前游戏数据会丢失#Wczytać tę kopię zapasową? Bieżące dane gry zostaną utracone.:|
+您不是Steam用户，无法使用反馈中心\n欢迎加入虚拟主播模拟器群430081239反馈问题#Zgłoszenia w grze są dostępne tylko dla użytkowników Steam.\nProblem możesz też zgłosić w grupie QQ 430081239.:|
+非Steam用户无法使用反馈中心#Zgłoszenia wymagają konta Steam:|
+问题详细描述是反馈具体问题\n例如如何触发这个报错,游戏有什么地方不合理等#Opisz dokładnie problem.\nNapisz/com jak wywołać błąd lub co Twoim zdaniem warto w grze poprawić.:|
+请填写问题描述#Podaj opis problemu:|
+感谢您的反馈和提交#Dziękujemy za zgłoszenie:|
+您的反馈已提交成功,感谢您的反馈与提交\nVOS将会尽快处理您的反馈并做的更好#Zgłoszenie zostało wysłane. Dziękujemy!\nZespół VOS zajmie się nim tak szybko/com jak to możliwe.:|
+您今天的反馈次数已达上限#Osiągnięto dzienny limit zgłoszeń:|
+您今天的反馈次数已达上限,请明天再来反馈.\n或欢迎加入虚拟主播模拟器群430081239反馈问题#Dzienny limit zgłoszeń został wyczerpany. Spróbuj ponownie jutro.\nMożesz też zgłosić problem w grupie QQ 430081239.:|
+反馈提交失败,遇到错误#Wystąpił błąd podczas wysyłania zgłoszenia:|
+反馈上传失败\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n服务器消息:#Nie udało się wysłać zgłoszenia.\nMożesz zgłosić problem w grupie QQ 430081239.\nOdpowiedź serwera::|
+反馈上传失败,可能是网络或其他问题导致无法上传\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n#Nie udało się wysłać zgłoszenia. Przyczyną może być problem z połączeniem.\nMożesz zgłosić problem w grupie QQ 430081239.\n:|
+存档名称:{0}\n存档等级:{1}\n存档金钱:{2}\nHashCheck:{3}\n是否加载该备份存档? 当前游戏数据会丢失#Nazwa zapisu: {0}\nPoziom: {1}\nPieniądze: {2}\nKontrola integralności: {3}\nWczytać tę kopię zapasową? Bieżące dane gry zostaną utracone.:|
+{0} 上传至WorkShop服务器失败\n请检查网络后重试\n请注意:上传和下载工坊物品可能需要良好的网络条件\n失败原因:{1}#Nie udało się przesłać „{0}” do Warsztatu Steam.\nSprawdź połączenie z internetem i spróbuj ponownie.\nPrzesyłanie i pobieranie plików z Warsztatu może wymagać stabilnego połączenia.\nPrzyczyna: {1}:|

@@ -1,0 +1,89 @@
+可加入#Można dołączyć:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+访客表#Pokój gościnny:|
+创建#Utwórz:|
+已经有加入了一个访客表,无法再创建更多#Jesteś już w pokoju. Opuść go/com aby utworzyć kolejny.:|
+加入#Dołącz:|
+加入访客表#Dołącz do pokoju:|
+请输入访客表ID#Wpisz identyfikator pokoju.:|
+收到来自{0}的访客邀请,是否加入?#Gracz {0} zaprasza Cię do pokoju. Dołączyć?:|
+{0}在摸{1}的头#{0} głaszcze {1} po głowie.:|
+{0}花费${3}给{1}买了{2}#{0} kupuje dla {1} przedmiot {2} za {3} $.:|
+{0}给{1}买了{2}#{0} kupuje dla {1} przedmiot {2}.:|
+摸头#Pogłaszcz po głowie:|
+摸身体#Pogłaszcz:|
+捏脸#Uszczypnij w policzek:|
+退出访客表#Opuść pokój:|
+私聊#Czat prywatny:|
+公聊#Czat publiczny:|
+大家#Wszyscy:|
+{0}的{1}#{0} — {1}:|
+{0}在捏{1}的脸#{0} szczypie {1} w policzek.:|
+{0} 悄悄地对你说: {1}#{0} szepcze do Ciebie: {1}:|
+{0} 对 {2} 说: {1}#{0} mówi do {2}: {1}:|
+{0} 对大家说: {1}#{0} mówi do wszystkich: {1}:|
+和{0}悄悄说#Szepnij do {0}:|
+和{0}说#Porozmawiaj z {0}:|
+给更好的{0}买#Kup przedmiot dla {0}:|
+{0}的访客表#Pokój gracza {0}:|
+访客表已被房主{0}关闭#Gospodarz {0} zamknął pokój.:|
+确定要关闭访客表吗?#Zamknąć pokój?:|
+默认存档无法删除,请使用重新开始功能重新开始游戏#Nie można usunąć domyślnego zapisu. Aby rozpocząć nową grę/com wybierz „Zacznij od nowa”.:|
+当前多开已经加载,请先关闭改多开后重试#Ten zapis jest już używany. Zamknij okno tego zwierzaka i spróbuj ponownie.:|
+删除前确认#Potwierdź usunięcie:|
+是否删除当前选择({0})的多开存档?#Usunąć zapis dodatkowego zwierzaka „{0}”?:|
+开始工作#Rozpocznij pracę:|
+开始学习#Rozpocznij naukę:|
+开始玩耍#Rozpocznij zabawę:|
+复制全文#Kopiuj pełny tekst:|
+关闭#Zamknij:|
+theme#Motyw:|
+的访客表#— pokój gościnny:|
+主持人#Gospodarz:|
+访客表ID#Identyfikator pokoju:|
+访客列表#Lista gości:|
+消息日志#Dziennik wiadomości:|
+允许好友加入#Zezwól znajomym na dołączanie:|
+选择说话对象#Wybierz rozmówcę:|
+访客#Goście:|
+来自#Od:|
+重置位置#Przywróć pozycję:|
+送客#Wyproś gościa:|
+已成功连接到访客表#Dołączono do pokoju.:|
+好友{0}已退出访客表#{0} opuszcza pokój.:|
+好友{0}已加入访客表#{0} dołącza do pokoju.:|
+您以前遭遇过数据溢出, 已根据游戏时长自动添加进当前数值#Wcześniej doszło do przekroczenia zakresu danych. Gra uzupełniła brakującą wartość na podstawie czasu rozgrywki.:|
+数据溢出恢复#Odzyskano dane:|
+如果比较重要或需要反馈,请联系:\rB站: 虚拟桌宠模拟器 \r邮箱: service@exlb.net \rGithub: https://github.com/LorisYounger/VPet#W pilnych sprawach i jeśli potrzebujesz odpowiedzi/com skontaktuj się z nami.\rE-mail: service@exlb.net\rGitHub: https:/!/!github.com/!LorisYounger/!VPet:|
+工作面板#Panel pracy:|
+获得效率#Wydajność:|
+饱腹消耗#Utrata sytości:|
+口渴消耗#Utrata nawodnienia:|
+心情消耗#Spadek nastroju:|
+等级限制#Wymagany poziom:|
+花费时间#Czas trwania:|
+奖励倍率#Mnożnik nagrody:|
+倍率调整#Dostosuj mnożnik:|
+允许好友交互#Zezwól znajomym na interakcje:|
+详细内容信息#Szczegóły:|
+详细描述\reg:报错详细信息#Szczegółowy opis/com\rnp. treść komunikatu o błędzie:|
+是否上传当前游戏存档#Wysłać bieżący zapis gry?:|
+Alibaba PuHuiTi Regular#Alibaba PuHuiTi Regular:|
+HarmonyOS Sans#HarmonyOS Sans:|
+MiSans Regular#MiSans Regular:|
+OPPOSans R#OPPOSans R:|
+凤凰点阵体 12px#Phoenix 12 px:|
+得意黑#DeYi Black:|
+原版默认#Domyślny:|
+混色紫#Odcienie fioletu:|
+当前工作数据属性超模,已自动取消#Automatycznie przerwano pracę/com bo jej parametry przekraczają dopuszczalne wartości.:|
+{0}生病了,已自动退出访客表#{0} źle się czuje i automatycznie opuszcza pokój.:|
+{0}生病了,无法创建或者加入访客表#{0} źle się czuje i nie może teraz utworzyć pokoju ani do niego dołączyć.:|
+{0}花费${3}给{4}的{1}买了{2}#{0} kupuje za {3} $ przedmiot „{2}” dla zwierzaka {1}. Opiekunem jest {4}.:|
+{0}给{3}的{1}买了{2}#{0} kupuje przedmiot „{2}” dla zwierzaka {1}. Opiekunem jest {3}.:|
+已将当前选择 {0} 设为默认启动存档#„{0}” to teraz domyślny zapis wczytywany przy uruchomieniu gry.:|
+默认#Domyślny:|
+设置当前多开存档为默认启动项#Wczytuj ten zapis przy uruchamianiu gry:|
+检测到游戏库中包含使命召唤,建议不要在运行COD时运行桌宠\n根据社区反馈, COD可能会误报桌宠为作弊软件#W Twojej bibliotece jest Call of Duty. Zalecamy zamknięcie VPet na czas gry w CoD.\nWedług zgłoszeń graczy CoD czasem błędnie rozpoznaje VPet jako program do oszukiwania.:|
+好的#OK:|
+是#Tak:|
+否#Nie:|

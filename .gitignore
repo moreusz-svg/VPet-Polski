@@ -1,0 +1,12 @@
+# Lokalne ustawienia, zapisy i archiwa
+Setting*.lps*
+Saves/
+Saves_BKP/
+*.bkp
+*.bak
+*.zip
+*.log
+*.tmp
+.env
+Thumbs.db
+.DS_Store

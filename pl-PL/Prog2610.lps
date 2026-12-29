@@ -1,0 +1,141 @@
+当前不生效#Nieaktywne:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+生活状态#Stan zwierzaka:|
+增益#Premie:|
+减益#Utrudnienia:|
+特殊#Efekty specjalne:|
+暂无 Buff#Brak efektów:|
+增减益：{0}#Premie i utrudnienia: {0}:|
+未命名效果#Nienazwany efekt:|
+来源：{0}#Źródło: {0}:|
+未知来源#Nieznane źródło:|
+适用活动：{0}#Dotyczy zajęć: {0}:|
+体力消耗倍率#Mnożnik zużycia energii:|
+物品体力收益倍率#Mnożnik energii z przedmiotów:|
+体力变化倍率#Mnożnik zmiany energii:|
+物品饱腹度收益倍率#Mnożnik sytości z przedmiotów:|
+饱腹度变化倍率#Mnożnik zmiany sytości:|
+物品口渴值收益倍率#Mnożnik nawodnienia z przedmiotów:|
+口渴值变化倍率#Mnożnik zmiany nawodnienia:|
+物品心情收益倍率#Mnożnik nastroju z przedmiotów:|
+心情变化倍率#Mnożnik zmiany nastroju:|
+物品健康收益倍率#Mnożnik zdrowia z przedmiotów:|
+健康变化倍率#Mnożnik zmiany zdrowia:|
+金钱收益倍率#Mnożnik przychodów:|
+物品经验收益倍率#Mnożnik PD z przedmiotów:|
+经验变化倍率#Mnożnik zmiany PD:|
+物品好感度收益倍率#Mnożnik przywiązania z przedmiotów:|
+好感度变化倍率#Mnożnik zmiany przywiązania:|
+工作金钱收益倍率#Mnożnik zarobków z pracy:|
+学习经验收益倍率#Mnożnik PD z nauki:|
+娱乐经验收益倍率#Mnożnik PD z rozrywki:|
+工作／学习／娱乐收益倍率#Mnożnik korzyści z pracy/com nauki i zabawy:|
+体力／饱腹度／口渴值上限#Maks. energia/com sytość i nawodnienie:|
+心情上限#Maks. nastrój:|
+全部({0})#Wszystkie ({0}):|
+增益({0})#Premie ({0}):|
+减益({0})#Utrudnienia ({0}):|
+特殊({0})#Specjalne ({0}):|
+当前：{0}#Teraz: {0}:|
+永久#Trwały:|
+{0}天{1}小时#{0} dni/com {1} godz.:|
+{0}小时{1}分#{0} godz./com {1} min:|
+{0}分{1}秒#{0} min/com {1} s:|
+{0}秒#{0} s:|
+无活动#Brak zajęć:|
+所有活动#Wszystkie zajęcia:|
+空闲#Bezczynność:|
+娱乐#Rozrywka:|
+旅行#Podróże:|
+其他#Inne:|
+使用物品#Użyj przedmiotu:|
+日程表开启期间#Gdy harmonogram jest aktywny:|
+日程表开启期间的{0}#{0} przy aktywnym harmonogramie:|
+工作中介抽成#Prowizja agencji pracy:|
+培训机构学习效率#Skuteczność nauki w instytucie szkoleniowym:|
+{0} 当前状态很好! 工作／学习／娱乐效率提升{1}%#{0} jest w świetnej formie! Korzyści z pracy/com nauki i zabawy rosną o {1}%.:|
+{0} 当前状态不佳, 工作／学习／娱乐效率降低{1}%#{0} jest w kiepskiej formie. Korzyści z pracy/com nauki i zabawy maleją o {1}%.:|
+状态效率#Wpływ samopoczucia na wydajność:|
+当前状态#Stan zwierzaka:|
+效果#Efekt:|
+持续#Czas trwania:|
+刷新列表#Odśwież listę:|
+尝试启动桌宠#Spróbuj uruchomić VPet:|
+流式说话测试#Test wypowiedzi strumieniowych:|
+体力获取倍率#Mnożnik odzyskiwania energii:|
+饱腹度获取倍率#Mnożnik wzrostu sytości:|
+口渴值获取倍率#Mnożnik nawodnienia:|
+心情获取倍率#Mnożnik poprawy nastroju:|
+健康获取倍率#Mnożnik odzyskiwania zdrowia:|
+饱腹度消耗倍率#Mnożnik utraty sytości:|
+口渴值消耗倍率#Mnożnik utraty nawodnienia:|
+心情消耗倍率#Mnożnik spadku nastroju:|
+健康消耗倍率#Mnożnik utraty zdrowia:|
+经验获取倍率#Mnożnik zdobywanych PD:|
+好感度获取倍率#Mnożnik przyrostu przywiązania:|
+宠物名称#Imię zwierzaka:|
+前往 翻译贡献#Pomóż w tłumaczeniu:|
+MOD 目录不存在，可能已被删除或取消订阅。#Brakuje folderu moda. Być może został usunięty lub anulowano subskrypcję.:|
+打开 MOD 目录失败#Nie udało się otworzyć folderu moda:|
+出售#Sprzedaj:|
+缺少前置模组#Brakuje wymaganego moda:|
+缺少必需前置模组：{0}#Brak wymaganego moda: {0}:|
+需要启用以下任一前置模组：{0}#Włącz przynajmniej jeden z wymaganych modów: {0}:|
+模组 {0} 未加载\n{1}#Nie wczytano moda {0}\n{1}:|
+食用#Jedz:|
+饮用#Pij:|
+服用#Weź:|
+赠送#Podaruj:|
+购买物品已放入背包#Zakup trafił do plecaka.:|
+让宠物自己吃物品栏的东西#Pozwól zwierzakowi jeść zapasy z ekwipunku:|
+让宠物自己使用物品栏的礼物#Pozwól zwierzakowi używać prezentów z ekwipunku:|
+当宠物口渴、饥饿或不开心的时候会自己吃物品栏里的食物#Gdy zwierzak zgłodnieje/com poczuje pragnienie lub będzie w złym nastroju/com sam sięgnie po zapasy z ekwipunku.:|
+当宠物不开心的时候会自己使用物品栏里的礼物#Gdy zwierzak będzie w złym nastroju/com sam skorzysta z prezentów w ekwipunku.:|
+出售 {0} x{1} 成功，获得 $ {2:f2}#Sprzedano {0} × {1} za {2:f2} $.:|
+al_take_autoitem#{name} użyła przedmiotu z plecaka: {0} × {1}.:|
+子分类#Podkategoria:|
+Item_Food_Meal#Dania główne:|
+Item_Food_Snack#Przekąski:|
+Item_Food_Drink#Napoje:|
+Item_Food_Functional#Przedmioty użytkowe:|
+Item_Food_Drug#Leki:|
+Item_Food_Gift#Prezenty:|
+Item_Food_Other#Inne:|
+更好买购买#Kup w BetterBuy:|
+前往更好买购买物品#Przejdź do BetterBuy/com aby kupić przedmioty:|
+总览#Przegląd:|
+当前无生效修改#Brak aktywnych modyfikatorów:|
+刷新#Odśwież:|
+备份#Kopia zapasowa:|
+Steam云#Steam Cloud:|
+Steam云备份存档, 跟随Steam账号保存#Kopia zapisu gry w chmurze Steam przypisana do Twojego konta.:|
+Steam云存档文件不存在,请刷新后重试#Nie znaleziono zapisu w chmurze Steam. Odśwież listę i spróbuj ponownie.:|
+加载失败#Nie udało się wczytać zapisu:|
+读取Steam云存档失败,请稍后重试#Nie udało się odczytać zapisu z chmury Steam. Spróbuj ponownie później.:|
+存档文件不存在,请刷新后重试#Nie znaleziono pliku zapisu. Odśwież listę i spróbuj ponownie.:|
+存档名称:{0}\n保存时间:{1}\n存档等级:{2}\n存档金钱:{3}\nHashCheck:{4}\n是否加载该备份存档? 当前游戏数据会丢失#Nazwa zapisu: {0}\nData zapisu: {1}\nPoziom: {2}\nPieniądze: {3}\nKontrola integralności: {4}\nWczytać tę kopię zapasową? Bieżące dane gry zostaną utracone.:|
+加载成功#Wczytano zapis:|
+已选择#Wybrano:|
+确认#Potwierdź:|
+确定#OK:|
+选择物品#Wybierz przedmiot:|
+未找到该固定ID,请检查输入#Nie znaleziono takiego stałego identyfikatora. Sprawdź wpisaną wartość.:|
+这个玩具好像不能玩耍呢#Chyba nie da się bawić tą zabawką…:|
+存档不一致提示#Niezgodność zapisu:|
+动画加载错误,请尝试以下解决方法修复问题:\n	1. 删除游戏根目录`Cache`文件夹\n	2. 删除游戏根目录`mod\0000_core\pet`文件夹,并在Steam验证游戏完整性#Nie udało się wczytać animacji. Spróbuj wykonać poniższe czynności.\n/tab1. Usuń folder „Cache” z głównego folderu gry.\n/tab2. Usuń folder „mod\0000_core\pet” z głównego folderu gry/com a następnie sprawdź spójność plików gry na Steam.:|
+生日蛋糕提问!#Pytanie o tort urodzinowy!:|
+双份蛋糕#Podwójna porcja tortu:|
+答对啦! 奖励双份蛋糕!#Dobra odpowiedź! W nagrodę dostajesz podwójną porcję tortu!:|
+ (兼容)# (zgodna):|
+ (版本低)# (starsza wersja):|
+ (版本高)# (nowsza wersja):|
+自动选择窗口#Automatycznie wybierz okno:|
+和大家说#Powiedz wszystkim:|
+经测试,除正式版均无创意工坊权限,此功能仅作为展示#Tylko standardowa wersja gry ma dostęp do Warsztatu Steam. Tutaj dostępny jest wyłącznie podgląd tej funkcji.:|
+特殊版无法上传创意工坊#W edycji specjalnej nie można przesyłać plików do Warsztatu Steam.:|
+在所有工作区显示桌宠和访客#Pokazuj zwierzaka i gości na wszystkich pulpitach:|
+原生 Wayland 实验模式：长按提起后拖动。不支持自动走动、贴边、位置恢复和程序置顶；跨工作区显示请在桌面窗口菜单中设置。#W eksperymentalnym trybie Wayland przytrzymaj zwierzaka/com aby go podnieść i przeciągnąć. Automatyczne chodzenie/com przyciąganie do krawędzi/com przywracanie pozycji i opcja „Zawsze na wierzchu” są niedostępne. Wyświetlanie na wszystkich pulpitach ustaw w menu okna.:|
+工作区#Pulpity:|
+重启后可用#Dostępne po ponownym uruchomieniu:|
+插件文件名冲突：{0} 与已加载的 {1} 同名。#Konflikt nazw plików wtyczek. Plik {0} ma tę samą nazwę co wczytany już plik {1}.:|
+{0} 仅支持 Windows 版桌宠。#Funkcja „{0}” jest dostępna tylko w wersji VPet na Windows.:|
+{0} 读取失败，已使用默认设置。错误信息： {1}#Nie udało się wczytać „{0}”. Przywrócono ustawienia domyślne. Błąd: {1}:|

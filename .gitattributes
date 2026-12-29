@@ -1,0 +1,7 @@
+* text=auto
+*.lps text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+LICENSES/*.txt -text
+.gitattributes export-ignore
+.gitignore export-ignore

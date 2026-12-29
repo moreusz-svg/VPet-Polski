@@ -1,0 +1,34 @@
+VPet po polsku • 1.0.0
+https://github.com/moreusz-svg/VPet-Polski
+
+Nieoficjalna polska lokalizacja VPet-Simulator. Wydanie przygotowane
+dla kompilacji Steam 27659208. Projekt jest niezależny od twórców gry.
+
+ZAKRES ZMIAN
+
+W plikach pl-PL/*.lps zachowano klucze i parametry tekstów gry.
+Opracowano polskie nazwy, opisy, dialogi i komunikaty, dostosowano
+rozmiary niektórych okien oraz dodano polską nazwę i opis modułu Core.
+Zaktualizowano też objaśnienia sterowania i ręcznego przesuwania zwierzaka.
+W opracowaniu wykorzystano tłumaczenie maszynowe i dodatkową redakcję.
+
+ŹRÓDŁA I LICENCJE
+
+1. VPet-Simulator • LorisYounger i współtwórcy
+   Teksty bazowe i układ katalogu językowego
+   https://github.com/LorisYounger/VPet
+   https://github.com/LorisYounger/VPet/tree/0a98613fe1107042475737cd75a3daf2e35f6875/VPet-Simulator.Windows/mod/0000_core/lang
+   Apache License 2.0 • LICENSES/VPet-Apache-2.0.txt
+
+2. VPet.Lang.Polish • Copyright (c) 2024 Juzlus
+   Wcześniejszy przekład polski wykorzystany częściowo i zredagowany
+   https://github.com/Juzlus/VPet.Lang.Polish
+   MIT License • LICENSES/Juzlus-MIT.txt
+
+3. Narzędzia pomocnicze
+   Argos Translate, model EN→PL oparty na OPUS-MT
+   https://github.com/argosopentech/argospm-index
+   https://github.com/Helsinki-NLP/Opus-MT
+
+Paczka zawiera wyłącznie teksty. Nie zawiera gry, animacji, grafik,
+modeli tłumaczeniowych, plików konfiguracyjnych ani zapisów rozgrywki.

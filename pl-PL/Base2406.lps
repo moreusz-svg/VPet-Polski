@@ -1,0 +1,107 @@
+MOD移动设计错误#Błąd ruchu w animacji moda:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+当前动画移动设计错误: 已到达边界 左侧\n动画名称: {0}\n距离: {1}#Błąd ruchu. Animacja dotarła do lewej krawędzi.\nNazwa animacji: {0}\nOdległość: {1}:|
+当前动画移动设计错误: 已到达边界 右侧\n动画名称: {0}\n距离: {1}#Błąd ruchu. Animacja dotarła do prawej krawędzi.\nNazwa animacji: {0}\nOdległość: {1}:|
+当前动画移动设计错误: 已到达边界 上侧\n动画名称: {0}\n距离: {1}#Błąd ruchu. Animacja dotarła do górnej krawędzi.\nNazwa animacji: {0}\nOdległość: {1}:|
+当前动画移动设计错误: 已到达边界 下侧\n动画名称: {0}\n距离: {1}#Błąd ruchu. Animacja dotarła do dolnej krawędzi.\nNazwa animacji: {0}\nOdległość: {1}:|
+取消#Anuluj:|
+{0}花费${3}{4}的给{1}买了{2}#{0} kupuje dla {1} przedmiot „{2}” za {3} $ {4}.:|
+抽成#Prowizja:|
+请选择# Wybierz :|
+套餐#Pakiet:|
+工作时间过长#Zbyt dużo pracy:|
+工作时间过长,请添加更多的休息时间#Czas pracy jest za długi. Dodaj więcej przerw.:|
+暂无签署套餐#Brak umowy na pakiet:|
+效率#Wydajność:|
+签署失败#Nie udało się podpisać umowy:|
+套餐已激活#Pakiet aktywny:|
+工作套餐已激活,是否替换?#Masz już aktywny pakiet pracy. Zastąpić go nowym?:|
+学习套餐已激活,是否替换?#Masz już aktywny pakiet nauki. Zastąpić go nowym?:|
+签署成功#Podpisano umowę:|
+套餐 {0} 签署成功#Podpisano umowę na pakiet „{0}”.:|
+套餐未激活#Pakiet nieaktywny:|
+工作套餐未激活,请前往日程表签署工作中介套餐#Aby aktywować pakiet pracy/com otwórz harmonogram i podpisz umowę z agencją pracy.:|
+工作套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的工作或前往日程表签署新的工作中介套餐#Zbyt niski poziom pakietu pracy ({0}/!{1}).\nWybierz pracę o niższych wymaganiach lub mniejszym mnożniku albo podpisz nową umowę z agencją pracy w harmonogramie.:|
+套餐等级不足#Zbyt niski poziom pakietu:|
+学习套餐未激活,请前往日程表签署培训机构套餐#Aby aktywować pakiet nauki/com otwórz harmonogram i podpisz umowę z instytutem szkoleniowym.:|
+学习套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的学习或前往日程表签署新的培训机构套餐#Zbyt niski poziom pakietu nauki ({0}/!{1}).\nWybierz zajęcia o niższych wymaganiach lub mniejszym mnożniku albo podpisz nową umowę z instytutem szkoleniowym w harmonogramie.:|
+等级不足#Zbyt niski poziom:|
+等级不足15级,无法使用日程表#Harmonogram będzie dostępny od 15. poziomu.:|
+已启用#Włączono:|
+已禁用#Wyłączono :|
+已损坏#Uszkodzony:|
+未知, 可能是{0}#Nieznana przyczyna. Być może {0}:|
+模组载入错误\n路径:{0}\n异常:{1}#Błąd wczytywania moda\nŚcieżka: {0}\nBłąd: {1}:|
+确定清空吗#Wyczyścić zawartość?:|
+未在路径\n{0}\n中找到模组#Nie znaleziono moda w folderze\n{0}\n:|
+当前设置未保存 确定要保存吗#Masz niezapisane zmiany. Zapisać ustawienia?:|
+确定全部重置吗#Przywrócić wszystkie wartości domyślne?:|
+确定全部保存吗#Zapisać wszystkie zmiany?:|
+确定重置设置吗\n名称: {0}\n路径: {1}#Przywrócić domyślne ustawienia?\nNazwa: {0}\nŚcieżka: {1}:|
+设置载入失败, 是否强制载入并重置\n[是]: 载入并重置\t[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Nie udało się wczytać ustawień. Wymusić wczytanie i przywrócić wartości domyślne?\n[Tak] Wczytaj i przywróć ustawienia/tab[Nie] Anuluj wczytywanie\nNazwa: {0}\nŚcieżka: {1}\nBłąd: {2}:|
+载入设置出错#Błąd wczytywania ustawień:|
+日程表#Harmonogram:|
+添加至日程表#Dodaj do harmonogramu:|
+机构签署#Umowy:|
+工作中介#Agencja pracy:|
+培训机构#Instytut szkoleniowy:|
+当前套餐#Aktualny pakiet:|
+选择等级#Wybierz poziom:|
+可用等级#Dostępne poziomy:|
+持续时间#Czas trwania:|
+天#dni:|
+办理费用#Opłaty:|
+签署#Podpisz:|
+剩余时间#Pozostały czas:|
+截止日期#Termin ważności:|
+日程安排#Plan zajęć:|
+添加休息#Dodaj przerwę:|
+合计#Razem:|
+工作时间#Czas pracy:|
+休息时间#Czas odpoczynku:|
+停止日程#Zatrzymaj harmonogram:|
+开始日程#Uruchom harmonogram:|
+日程表将在15级开放#Harmonogram dostępny od 15. poziomu:|
+大佬套餐#Pakiet dla mistrzów:|
+基础套餐#Pakiet podstawowy:|
+补习班#Korepetycje:|
+琪露诺的算术教室#Lekcje arytmetyki Cirno:|
+休息#Odpoczynek:|
+当前日程进度#Postęp realizacji planu:|
+上移#Przenieś w górę:|
+下移#Przenieś w dół:|
+学习内容#Rodzaj nauki:|
+玩耍内容#Rodzaj zabawy:|
+萌新套餐#Pakiet dla początkujących:|
+实习#Staż:|
+交学费#Zapłać czesne:|
+桌宠会员专属#Dostępne dla członków VPet:|
+入职体验#Dzień próbny:|
+从入门到入土#Od podstaw aż po grób:|
+老兵夏令营#Letni obóz weteranów:|
+速成班#Kurs intensywny:|
+暑假班#Kurs wakacyjny:|
+体验课#Lekcja próbna:|
+基础套餐，给你们看标准的，反正也没人用。#Zwykły pakiet podstawowy. Pokazujemy go dla porządku/com bo i tak nikt z niego nie korzysta.:|
+要求低，萌新很友好，但是抽成多了，欺负新来的。#Wymagania niskie/com za to prowizja wysoka. Tak się tu traktuje nowych!:|
+哇，等级好高！是大佬！#Ale poziom! Mamy tu prawdziwą szychę!:|
+记得实习证明叫单位盖章#Pamiętaj/com żeby poprosić firmę o pieczątkę na zaświadczeniu o stażu.:|
+上学交学费，工作也交学费#W szkole płacisz czesne. W pracy/com jak widać/com też.:|
+《虚拟桌宠模拟器》会员专享权益，多达11项功能，首次开通连续包月只要4块.#Specjalna oferta dla członków VPet! Aż 11 funkcji/com a pierwszy miesiąc odnawialnej subskrypcji kosztuje tylko 4 $.:|
+无要求体验一天，还是老板赚钱#Jeden dzień na próbę/com zero wymagań. A szef i tak na tym zarobi.:|
+非常普通的补习班，数据也很普通，让你怀疑怎么会出现在这里。#Zwyczajne korepetycje/com przeciętne wyniki. Aż się człowiek zastanawia/com jak tu trafiły.:|
+报名就送《从入门到跑路》，《从入门到放弃》。#Zapisz się/com a dostaniesz dwa poradniki. „Od podstaw do ucieczki” i „Od podstaw do rezygnacji”.:|
+报名就送老兵烧烤5块代金券#Przy zapisie otrzymasz bon o wartości 5 $ na grilla u weteranów.:|
+当你打了个喷嚏，老师已经开始讲下一本书了。#Wystarczy raz kichnąć/com a nauczyciel już omawia następny podręcznik.:|
+如果暑假就是用来补课的那不如取消算了。#Jeśli całe wakacje mają zejść na nadrabianiu lekcji/com to po co w ogóle je robić?:|
+帅哥，美女，游泳健身了解一下。#Hej/com może basen albo siłownia? Zapraszamy na zajęcia próbne!:|
+效率低很正常，你能听懂50%已经是⑨级别了。#Niska wydajność to norma. Jeśli rozumiesz choć połowę/com masz już poziom ⑨!:|
+开始活动#Rozpocznij aktywność:|
+您没有足够金钱来购买 {0}\n您需要 {1:f2} 金钱来购买\n您当前 {2:f2} 拥有金钱#Brakuje Ci pieniędzy na zakup „{0}”.\nCena: {1:f2} $\nMasz: {2:f2} $:|
+当前食物/物品属性超模,是否继续使用?\n使用超模食物可能会导致游戏发生不可预料的错误\n使用超模食物不影响大部分成就解锁\n本物品推荐价格为{0:f0}#Parametry tego przedmiotu przekraczają zalecane wartości. Użyć go mimo to?\nMoże to spowodować nieoczekiwane błędy w grze.\nWiększość osiągnięć wciąż będzie można odblokować.\nZalecana cena: {0:f0} $:|
+数据修复#Naprawa danych:|
+校准玩家游玩时间数据\r为失去超模计算(Hash检查)小标玩家重新获得小标#Skoryguj czas gry.\rJeśli utracono odznakę zgodności statystyk/com ta opcja pozwoli ją odzyskać.:|
+获取玩家游戏时间失败,请检查网络连接或稍后再试#Nie udało się pobrać czasu gry. Sprawdź połączenie z internetem lub spróbuj ponownie później.:|
+陪伴时长已更新#Zaktualizowano czas spędzony razem.:|
+修复成功#Naprawiono dane.:|
+当前游戏时间已经大于Steam服务器记录时间,无需修复#Lokalny czas gry przekracza już czas zarejestrowany przez Steam. Korekta jest zbędna.:|
+数据修复成功#Pomyślnie naprawiono dane.:|

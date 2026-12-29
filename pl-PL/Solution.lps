@@ -1,0 +1,118 @@
+VPET 设置编辑器#Edytor ustawień VPet:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+打开文件#Otwórz plik:|
+从资源管理器打开文件#Wybierz plik w Eksploratorze:|
+重置#Resetuj:|
+全部保存#Zapisz wszystko:|
+Mod管理#Zarządzaj modami:|
+保存为退出位置#Zapamiętaj pozycję przy zamykaniu:|
+设为当前位置#Użyj bieżącej pozycji:|
+设为当前窗口左上角顶点坐标的位置#Użyj współrzędnych lewego górnego rogu bieżącego okna:|
+每次间隔#Odstęp:|
+备份设置#Utwórz kopię ustawień:|
+桌宠设置#Ustawienia VPet:|
+桌宠状态#Stan zwierzaka:|
+启用桌宠状态#Włącz statystyki zwierzaka:|
+分钟左右主动进行一次互动 (走路发呆爬墙等) #min między samodzielnymi działaniami zwierzaka (spacer/com zamyślenie/com wspinaczka itp.) :|
+清空全部#Wyczyść wszystko:|
+搜索名称#Szukaj według nazwy:|
+链接#Odnośnik:|
+每周期一次#Raz na cykl:|
+搜索模组#Szukaj modów:|
+清除失效模组#Usuń niedostępne mody:|
+清除全部模组#Usuń wszystkie mody:|
+模组名称:#Nazwa moda::|
+作者:#Autor::|
+模组版本:#Wersja moda::|
+游戏版本:#Wersja gry::|
+模组路径:#Ścieżka do moda::|
+启用模组#Włącz mod:|
+启用模组代码#Włącz kod moda:|
+打开所在文件夹#Otwórz folder:|
+打开创意工坊页面#Otwórz stronę Warsztatu Steam:|
+VPET 存档查看器#Przeglądarka zapisów VPet:|
+搜索存档#Szukaj zapisów:|
+保存时间#Data zapisu:|
+游玩时长#Czas gry:|
+数据#Dane:|
+保存日期#Data zapisu:|
+模式#Tryb:|
+等级#Poziom:|
+哈希检查#Kontrola integralności:|
+值#Wartość:|
+VPET 问题解决工具#Narzędzie naprawcze VPet:|
+打开设置编辑器#Otwórz edytor ustawień:|
+打开存档查看器#Otwórz przeglądarkę zapisów:|
+打开翻译文本#Otwórz tekst tłumaczenia:|
+全部重置#Przywróć wszystkie ustawienia:|
+哈希#Suma kontrolna:|
+第一次启动桌宠打不开?#VPet nie otwiera się przy pierwszym uruchomieniu?:|
+想打开桌宠本体?#Chcesz uruchomić VPet?:|
+路径:"{0}" 异常:"{1}"#Ścieżka „{0}”. Błąd „{1}”.:|
+修改#Edytuj:|
+最小值#Minimum:|
+最大值#Maksimum:|
+确定清除全部模组吗#Usunąć wszystkie mody z ustawień?:|
+确定清除全部失效模组吗#Usunąć z ustawień wszystkie niedostępne mody?:|
+未找到模组\n路径: {0}#Nie znaleziono moda.\nŚcieżka: {0}:|
+确定重置为默认设置吗\n名称: {0}\n路径: {1}#Przywrócić ustawienia domyślne?\nNazwa: {0}\nŚcieżka: {1}:|
+确定重置全部设置吗#Przywrócić wszystkie ustawienia domyślne?:|
+设置载入失败\n[是]: 强制载入并重置	[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Nie udało się wczytać ustawień.\n[Tak] Wymuś wczytanie i zresetuj/tab[Nie] Anuluj wczytywanie\nNazwa: {0}\nŚcieżka: {1}\nBłąd: {2}:|
+提示#Informacja:|
+对于超模内容,游戏会自动计算合理价格.\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据.#Gra wyliczy odpowiednią cenę dla przedmiotów o zawyżonych parametrach.\rJeśli nie korzystasz z zawyżonych statystyk/com w panelu stanu pojawi się specjalna odznaka.:|
+发送诊断数据:\r发送游戏存档, 包括饱腹,状态等各种游戏内数据. 可能会包括该游戏内存和CPU使用情况#Wysyłaj dane diagnostyczne\rGra będzie przesyłać zapis zawierający m.in. sytość i stan zwierzaka. Może też przesłać informacje o zużyciu pamięci i procesora przez grę.:|
+不发送诊断数据:\r适用于启用修改器,修改过游戏数据等不符合分析数据条件. 或不希望提供游戏数据的玩家#Nie wysyłaj danych diagnostycznych\rWybierz tę opcję/com jeśli dane gry zostały zmienione/com korzystasz z programów do modyfikowania gry lub nie chcesz udostępniać swoich danych z gry.:|
+反馈频率(每周期)#Wysyłanie danych co określoną liczbę cykli:|
+语言#Język:|
+外部消息框#Zewnętrzne okno komunikatów:|
+在任务切换器中和Alt+Tab中隐藏窗口#Ukryj okno w widoku zadań i na liście Alt+Tab:|
+缩放#Skala:|
+解锁缩放限制,支持更大缩放倍率#Znieś ograniczenie skali/com aby umożliwić większe powiększenie:|
+启动#Uruchamianie:|
+设定#Ustaw:|
+主题与动画#Motyw i animacje:|
+设置主题#Wybierz motyw:|
+桌宠动画#Animacja zwierzaka:|
+桌宠透明度#Krycie zwierzaka:|
+启用数据计算#Zezwól na zmiany statystyk:|
+关闭数据计算时桌宠显示的状态#Stan zwierzaka po wyłączeniu zmian statystyk:|
+固定桌宠状态#Stały stan zwierzaka:|
+长按间隔(毫秒)#Czas przytrzymania (ms):|
+计算间隔(秒)#Odstęp między aktualizacjami (s):|
+互动周期(秒)#Cykl interakcji (s):|
+启动窗口切换，桌宠将能自动切换窗口#Pozwól zwierzakowi automatycznie poruszać się między oknami:|
+自动切换窗口#Automatyczne przełączanie okien:|
+启用桌宠智能移动#Włącz inteligentne poruszanie się:|
+智能移动时间间隔#Odstęp między próbami inteligentnego ruchu:|
+状态#Stan:|
+存档文件#Pliki zapisów:|
+搜索文件#Szukaj plików:|
+当前设置未保存, 是否保存#Masz niezapisane zmiany w ustawieniach. Zapisać je?:|
+自动保存频率(分钟)#Odstęp między automatycznymi zapisami (min):|
+清理#Wyczyść:|
+清理缓存的动画，声音文件#Usuń animacje i dźwięki z pamięci podręcznej:|
+使用桌宠选项式聊天功能#Używaj dialogów z wyborem odpowiedzi:|
+聊天接口#Interfejs czatu:|
+SubSettingModelType_Graphics#Grafika:|
+SubSettingModelType_System#System:|
+SubSettingModelType_Interactive#Interakcje:|
+SubSettingModelType_Customized#Personalizacja:|
+SubSettingModelType_Diagnostic#Diagnostyka:|
+SubSettingModelType_Mod#Mody:|
+True#Tak:|
+False#Nie:|
+亮色#Jasny:|
+暗色#Ciemny:|
+目标目录#Folder docelowy:|
+设置目录#Wybierz folder:|
+请先设置桌宠目标目录以启用工具功能#Aby korzystać z narzędzia/com najpierw wskaż folder VPet.:|
+暂无存档或未选择存档#Brak zapisów lub nie wybrano zapisu:|
+基础显示#Podstawowe ustawienia wyglądu:|
+模组#Mody:|
+设置文件#Plik ustawień:|
+未保存#Niezapisane:|
+没有设置或未选择设置#Brak ustawień lub nie wybrano pliku:|
+图像#Grafika:|
+定制#Personalizacja:|
+无效的文件夹#Nieprawidłowy folder:|
+错误#Błąd:|
+导出翻译文本#Eksportuj tłumaczenie:|

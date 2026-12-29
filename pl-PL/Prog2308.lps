@@ -1,0 +1,35 @@
+创意工坊物品无法进行上传,请移动到mod文件夹后重试#Aby przesłać element pobrany z Warsztatu Steam/com przenieś go do folderu „mod” i spróbuj ponownie.:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+由于修改游戏数据导致数据溢出,存档可能会出错\n开发者提醒您请不要使用过于超模的MOD#Po zmianie danych gry wartości przekroczyły dopuszczalny zakres. Zapis gry może być uszkodzony.\nTwórcy odradzają używanie modów/com które nadmiernie zwiększają statystyki.:|
+玩耍#Zabawa:|
+研究#Prowadź badania:|
+玩游戏#Zagraj w grę:|
+保存游戏#Zapisz grę:|
+手动保存桌宠存档,就算不手动保存,桌宠也会在退出的时候自动保存#Zapisz bieżący stan gry. Przy zamykaniu VPet zapisze go też automatycznie.:|
+保存成功#Zapisano grę:|
+模组 {0} 插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#Wtyczka moda {0} jest uszkodzona.\nVPet nie może jej wczytać.\nZgłoś problem autorowi moda.:|
+缓存被其他软件删除,游戏无法继续运行\n请重启游戏重新生成缓存#Inny program usunął pamięć podręczną. Gra nie może kontynuować działania.\nUruchom ją ponownie/com aby odtworzyć pamięć podręczną.:|
+游戏内存不足,请修改设置中渲染分辨率以便降低内存使用#Brakuje pamięci do działania gry. Zmniejsz rozdzielczość renderowania w ustawieniach.:|
+没有可以说的话#Nie mam teraz nic do powiedzenia.:|
+下次刷新剩余时间: {0:f1}分钟#Następne odświeżenie za {0:f1} min:|
+使用桌宠选项式\r聊天功能#Rozmowy z wyborem\rodpowiedzi:|
+支持MOD与创意工坊添加聊天内容#Nowe rozmowy można dodawać za pomocą modów/com także z Warsztatu Steam.:|
+按经验值#Wg PD:|
+删错误#Poprawianie błędów:|
+余额不足100，无法开启自动购买#Do włączenia automatycznych zakupów potrzeba co najmniej 100 $.:|
+让宠物自己买东西吃#Pozwól zwierzakowi samodzielnie kupować jedzenie:|
+当宠物口渴或者饥饿的时候会自己买东西吃\r请注意,宠物可能会乱花钱和吃错误的东西\r额外加收20%外卖运送费用#Gdy zwierzak zgłodnieje lub zachce mu się pić/com sam złoży zamówienie.\rMoże wydać za dużo lub wybrać coś/com co mu nie służy.\rDostawa kosztuje dodatkowo 20% wartości zamówienia.:|
+清屏#Wyczyść ekran:|
+游戏操作#Sterowanie:|
+自动超模MOD优化#Automatycznie równoważ mody:|
+对于超模内容,游戏会自动计算合理价格\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据#Gra wyliczy odpowiednią cenę dla przedmiotów o zawyżonych parametrach.\rJeśli nie korzystasz z zawyżonych statystyk/com w panelu stanu pojawi się specjalna odznaka.:|
+自动计算合理价格#Automatycznie dostosuj ceny:|
+该选项重启后生效#Zmiana zacznie działać po ponownym uruchomieniu gry.:|
+当前食物/物品属性超模,是否继续使用?\n使用超模食物可能会导致游戏发生不可预料的错误\n使用超模食物不影响大部分成就解锁\n本物品推荐价格为{0:f0}#Parametry tego przedmiotu przekraczają zalecane wartości. Użyć go mimo to?\nMoże to spowodować nieoczekiwane błędy w grze.\nWiększość osiągnięć wciąż będzie można odblokować.\nZalecana cena: {0:f0} $:|
+超模食物/物品使用提醒#Zawyżone parametry przedmiotu:|
+当前工作数据属性超模,是否继续工作?\n超模工作可能会导致游戏发生不可预料的错误\n超模工作不影响大部分成就解锁\n可以在设置中开启自动计算自动为工作设置合理数值#Parametry tej pracy przekraczają zalecane wartości. Kontynuować?\nMoże to spowodować nieoczekiwane błędy w grze.\nWiększość osiągnięć wciąż będzie można odblokować.\nW ustawieniach możesz włączyć automatyczne dostosowywanie parametrów pracy.:|
+超模工作提醒#Zawyżone parametry pracy:|
+是没有修改过存档/使用超模MOD的玩家专属标志#Odznaka dla graczy/com którzy nie modyfikowali zapisu gry ani nie korzystali z modów zawyżających statystyki.:|
+重新开始#Zacznij od nowa:|
+重新开始新游戏,重置统计等信息\r对于想要获得脱离超模从而获得成就非常有帮助#Rozpocznij nową grę i wyzeruj statystyki.\rPozwoli to znów zdobywać osiągnięcia zablokowane przez mody zawyżające statystyki.:|
+是否重置游戏数据重新开始?#Wyzerować dane gry i zacząć od nowa?:|
+重置成功#Zresetowano dane gry:|

@@ -1,0 +1,18 @@
+al_stream_invite_other#Zaproszenie do gry od {0} dla {hostname}.:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+al_stream_invite_vpet#Zaproszenie w odwiedziny od {0}.:|
+al_take_autofood#{name} kupiła sobie jedzenie: {0} × {1}.:|
+al_take_autodrink#{name} kupiła sobie coś do picia: {0} × {1}.:|
+al_take_autofeel#{name} kupiła sobie prezent: {0} × {1}.:|
+al_take_friend#Zakup od znajomego dla {name}: {0} × {1}.:|
+al_take_betterbuy#Zakup od {hostname} dla {name}: {0} × {1}.:|
+al_work_start#{name} zaczyna zajęcie „{0}”.:|
+al_work_end#{name} kończy zajęcie „{0}”. Łączny czas: {2} min.:|
+al_photo_unlock#Odblokowano zdjęcie „{0}”.:|
+i_schedulenote#Po zawarciu umowy z agencją pracy lub instytutem szkoleniowym wybierz zajęcia w odpowiednim panelu i dodaj je do harmonogramu.\nUstal godziny i kliknij „Rozpocznij”. Instytucja będzie przypominać Lolis o zajęciach/com a ona sama rozpocznie pracę lub naukę o wyznaczonej porze.:|
+al_petsay#{name} mówi: {0}:|
+al_hostsay#{hostname} mówi: {0}:|
+al_take_item#{hostname} używa przedmiotu „{0}” dla {name}.:|
+al_console#Konsola: {0}:|
+al_touch_head#{hostname} głaszcze {name} po głowie.:|
+al_touch_body#{hostname} głaszcze {name} po ciele.:|
+al_pinch#{hostname} szczypie {name} w policzek.:|

@@ -1,0 +1,35 @@
+MOD 信息或文件与作者上传的版本不一致#Dane lub pliki moda różnią się od wersji przesłanej przez autora.:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+检测到已确认的风险样本#Wykryto znane zagrożenie:|
+MOD 已通过历史兼容验证#Potwierdzono zgodność moda ze starszą wersją:|
+MOD 完整性验证通过#Potwierdzono integralność moda:|
+该创意工坊作品已绑定其他作者#Ten element Warsztatu Steam jest przypisany do innego autora.:|
+检测到风险内容#Wykryto niebezpieczną zawartość:|
+MOD 标识不一致#Niezgodny identyfikator moda:|
+MOD 英文名称不一致#Niezgodna angielska nazwa moda:|
+MOD 简体中文名称不一致#Niezgodna nazwa moda w języku chińskim uproszczonym:|
+MOD 文件内容不一致#Niezgodna zawartość plików moda:|
+Steam 作者不一致#Niezgodne konto autora na Steam:|
+创意工坊校验未通过#Mod nie przeszedł weryfikacji Warsztatu Steam:|
+无法完成创意工坊校验：{0}#Nie udało się dokończyć weryfikacji Warsztatu Steam. {0}:|
+以下创意工坊 MOD 未通过完整性或风险验证，已阻止加载：\n{0}#Zablokowano wczytywanie poniższych modów z Warsztatu Steam/com ponieważ nie przeszły kontroli integralności lub bezpieczeństwa.\n{0}:|
+创意工坊 MOD 验证失败#Nie udało się zweryfikować modów z Warsztatu Steam:|
+该 MOD 未通过创意工坊校验，无法启用：\n{0}#Mod nie przeszedł weryfikacji Warsztatu Steam i nie można go włączyć.\n{0}:|
+启用模组失败#Nie udało się włączyć moda:|
+该 MOD 未通过创意工坊校验，无法启用代码插件：\n{0}#Mod nie przeszedł weryfikacji Warsztatu Steam. Nie można włączyć jego wtyczki z kodem.\n{0}:|
+启用代码插件失败#Nie udało się włączyć kodu wtyczki:|
+{0} 准备WorkShop上传失败\n请检查网络后重试\n失败原因:{1}#Nie udało się przygotować „{0}” do przesłania do Warsztatu Steam.\nSprawdź połączenie z internetem i spróbuj ponownie.\nPrzyczyna: {1}:|
+创意工坊校验失败#Błąd weryfikacji Warsztatu Steam:|
+当前 Steam 账号未通过游戏拥有验证#Nie udało się potwierdzić/com że gra jest przypisana do bieżącego konta Steam.:|
+当前游戏版本过旧，无法完成上传验证#Ta wersja gry jest zbyt stara/com aby dokończyć weryfikację przed przesłaniem.:|
+非代码插件MOD检测出代码#Wykryto kod w modzie/com który według deklaracji nie zawiera wtyczek z kodem.:|
+该 MOD 记录的作者与当前 Steam 账号不一致，无法更新#Bieżące konto Steam różni się od konta autora zapisanego w modzie. Nie można zaktualizować moda.:|
+该创意工坊作品已绑定其他作者，不能覆盖上传#Ten element Warsztatu Steam jest przypisany do innego autora. Nie można go nadpisać.:|
+上传验证未通过#Weryfikacja przed przesłaniem nie powiodła się.:|
+无法连接创意工坊验证服务，已取消上传。\n{0}#Nie udało się połączyć z usługą weryfikacji Warsztatu Steam. Anulowano przesyłanie.\n{0}:|
+正在准备上传#Przygotowywanie do przesłania…:|
+正在验证#Weryfikacja…:|
+MOD上传验证失败#Błąd weryfikacji moda przed przesłaniem:|
+Steam 身份验证失败，请稍后重试#Uwierzytelnianie Steam nie powiodło się. Spróbuj ponownie później.:|
+Steam 验证服务暂时不可用，请稍后重试#Usługa weryfikacji Steam jest chwilowo niedostępna. Spróbuj ponownie później.:|
+Steam 游戏时长不足，暂不能上传包含代码的 MOD#Twój czas gry na Steam jest jeszcze zbyt krótki/com aby przesyłać mody zawierające kod.:|
+重启进行重新校验#Uruchom ponownie/com aby powtórzyć weryfikację:|

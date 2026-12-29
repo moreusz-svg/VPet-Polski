@@ -1,0 +1,68 @@
+统计面板#Panel statystyk:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+搜索统计#Szukaj w statystykach:|
+数量#Liczba:|
+详情面板#Szczegóły:|
+购买次数#Liczba zakupów:|
+统计#Statystyki:|
+0_feel#Nastrój na poziomie 0:|
+0_f_sd#Nastrój i nawodnienie jednocześnie na poziomie 0:|
+autogift#Automatyczne zakupy prezentów:|
+bb_food#Wydatki na towary specjalne:|
+0_sd_sf#Sytość i nawodnienie jednocześnie na poziomie 0:|
+0_strengthdrink#Nawodnienie na poziomie 0:|
+0_strengthfood#Sytość na poziomie 0:|
+100_all#Wszystkie wskaźniki pełne:|
+ill_nomoney#Choroba przy pustym portfelu:|
+autobuy#Liczba zakupów automatycznych:|
+bb_drink#Wydatki na napoje:|
+bb_drug_exp#PD zdobyte dzięki lekom:|
+bb_drug#Wydatki na leki:|
+bb_functional#Wydatki na przedmioty użytkowe:|
+bb_gift#Wydatki na prezenty:|
+bb_gift_like#Przywiązanie zdobyte dzięki prezentom:|
+bb_meal#Wydatki na posiłki:|
+bb_snack#Wydatki na przekąski:|
+betterbuy#Wydatki w BetterBuy:|
+buytimes#Liczba zakupów w BetterBuy:|
+level#Poziom:|
+level_g_money#Poziom wyższy niż kwota na koncie:|
+likability#Przywiązanie:|
+menu_pop#Liczba otwarć paska menu:|
+money#Pieniądze:|
+move_length#Pokonana odległość (px):|
+music#Liczba tańców do muzyki:|
+open_times#Liczba uruchomień gry:|
+say_exp_p#Rozmowy z zyskiem PD:|
+say_exp_d#Rozmowy ze stratą PD:|
+say_like_p#Rozmowy zwiększające przywiązanie:|
+say_like_d#Rozmowy zmniejszające przywiązanie:|
+say_money_p#Rozmowy z zyskiem pieniędzy:|
+say_money_d#Rozmowy ze stratą pieniędzy:|
+say_times#Liczba rozmów:|
+single_profit_exp#PD zdobyte podczas jednej pracy:|
+single_profit_money#Zarobek za jedną pracę:|
+sleep_time#Czas snu (s):|
+study_time#Czas nauki (s):|
+total_time#Łączny czas gry (s):|
+touch_body#Pogłaskania po ciele:|
+touch_head#Pogłaskania po głowie:|
+work_time#Czas pracy (s):|
+eval_active_days#Dni aktywności:|
+eval_active_streak#Bieżąca seria dni aktywności:|
+eval_longest_active_streak#Najdłuższa seria dni aktywności:|
+eval_last_active_day#Data ostatniej aktywności:|
+eval_longest_session_seconds#Najdłuższa sesja (s):|
+eval_recent_7_days_seconds#Wspólny czas w ostatnich 7 dniach (s):|
+eval_recent_30_days_seconds#Wspólny czas w ostatnich 30 dniach (s):|
+eval_work_started#Rozpoczęte sesje pracy:|
+eval_work_completed#Ukończone sesje pracy:|
+eval_work_completion_rate#Odsetek ukończonych sesji pracy (0–1):|
+eval_work_total_money#Łączny zarobek z pracy:|
+eval_study_started#Rozpoczęte sesje nauki:|
+eval_study_completed#Ukończone sesje nauki:|
+eval_study_completion_rate#Odsetek ukończonych sesji nauki (0–1):|
+eval_study_total_exp#Łączne PD z nauki:|
+eval_day#Wspólny czas w ciągu dnia (s):|
+eval_month#Wspólny czas w ciągu miesiąca (s):|
+eval_work_project#Liczba projektów w pracy:|
+eval_study_project#Liczba projektów w nauce:|

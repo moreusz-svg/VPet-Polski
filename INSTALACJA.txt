@@ -1,0 +1,49 @@
+VPet po polsku • 1.0.0
+Windows / Steam • sprawdzono z kompilacją 27659208
+
+INSTALACJA
+
+1. Zamknij VPet. Jeśli działa w zasobniku systemowym obok zegara, zamknij
+   go również tam.
+2. Rozpakuj VPet-Polski.zip. Potrzebujesz folderu pl-PL z 39 plikami .lps.
+3. W bibliotece Steam kliknij prawym przyciskiem VPet-Simulator i wybierz
+   Zarządzaj → Przeglądaj pliki lokalne.
+4. W katalogu gry otwórz mod\0000_core\lang i skopiuj do niego cały folder
+   pl-PL. Jeśli masz już taki folder, najpierw przenieś go poza katalog gry.
+5. Sprawdź przykładową ścieżkę od folderu gry.
+
+   mod\0000_core\lang\pl-PL\Base2306.lps
+
+6. Uruchom VPet. Kliknij zwierzaka prawym przyciskiem myszy i otwórz
+   odpowiednie menu.
+
+   Angielski                 System → Settings → Graphics
+   Chiński uproszczony       系统 → 设置面板 → 图形
+   Chiński tradycyjny        系統 → 設定選單 → 顯示
+   Polski                    System → Ustawienia → Grafika
+
+7. Na liście Language wybierz pl-PL i uruchom VPet ponownie.
+
+JEŚLI JĘZYKA NIE MA NA LIŚCIE
+
+Sprawdź, czy pliki .lps leżą bezpośrednio w pl-PL. Częstym powodem
+problemu jest podwójny folder pl-PL\pl-PL. Zamknij VPet całkowicie
+i uruchom ponownie. Opcja Language zachowuje angielską nazwę.
+
+USUWANIE I AKTUALIZACJA
+
+Aby usunąć paczkę, wybierz inny język w VPet, zamknij grę i przenieś
+folder mod\0000_core\lang\pl-PL poza folder gry. Jeśli masz kopię
+wcześniejszego polskiego tłumaczenia, możesz przywrócić ją na miejsce.
+
+Po aktualizacji gry może być konieczne ponowne skopiowanie folderu pl-PL.
+Nowe teksty gry mogą jeszcze nie mieć tłumaczenia.
+
+Najnowsze wydanie
+https://github.com/moreusz-svg/VPet-Polski/releases/latest
+
+Opis, źródła i pomoc
+https://github.com/moreusz-svg/VPet-Polski
+
+Zgłoszenia błędów
+https://github.com/moreusz-svg/VPet-Polski/issues

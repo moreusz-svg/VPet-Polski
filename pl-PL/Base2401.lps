@@ -1,0 +1,7 @@
+由于操作系统的设计，通过我们软件启动的程序可能会在任务管理器中归类为我们软件的子进程，这可能导致CPU/内存占用显示较高#Menedżer zadań może grupować programy otwarte przez VPet jako jego procesy podrzędne. Wyświetlane zużycie procesora i pamięci może wtedy obejmować również te programy.:|/// Polski przekład i redakcja w projekcie VPet-Polski. Zmiany i źródła w NOTICE.txt.
+关于CPU/内存占用显示较高的一次性提示#Zużycie procesora i pamięci w Menedżerze zadań:|
+尝试加载动画和生成缓存\n该步骤可能会耗时比较长\n请耐心等待#Wczytywanie animacji i tworzenie pamięci podręcznej\nTo może chwilę potrwać.\nProszę czekać.:|
+检测到经验值超过 9,223,372,036 导致算数溢出\n已经自动回正#Liczba punktów doświadczenia przekroczyła limit 9 223 372 036.\nGra automatycznie skorygowała tę wartość.:|
+检测到金钱超过 9,223,372,036 导致算数溢出\n已经自动回正#Kwota pieniędzy przekroczyła limit 9 223 372 036.\nGra automatycznie skorygowała tę wartość.:|
+数据溢出警告#Ostrzeżenie o przekroczeniu zakresu danych:|
+缓存清理完成#Wyczyszczono pamięć podręczną.:|
